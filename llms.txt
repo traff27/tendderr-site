@@ -1,6 +1,6 @@
 # Tendderr
 
-> Tendderr helps small and mid-sized contractors find suitable public-sector contracts and prepare tenders, in England, Wales and Northern Ireland, plus Irish eTenders support. We don't cover Scotland. Sectors: commercial cleaning, grounds maintenance, property maintenance, minor construction and refurbishment, trades and repairs (electrical, plumbing, heating, roofing), pest control, security and CCTV, waste and recycling, fire safety, gas and electrical compliance, IT support and telecoms, and facilities management. Fixed fees, published up front, no commission: clients keep 100% of what they win.
+> Tendderr helps small and mid-sized contractors find suitable public-sector contracts and prepare tenders, in England, Wales and Northern Ireland, plus Irish eTenders support. We don't cover Scotland. Sectors: commercial cleaning, grounds maintenance, property maintenance, minor construction and refurbishment, trades and repairs (electrical, plumbing, heating, roofing), pest control, security and CCTV, waste and recycling, fire safety, gas and electrical compliance, IT support and telecoms, and facilities management. Fixed fees, published up front, no win fee: clients keep 100% of what they win.
 
 Key facts:
 - Business: Tendderr is a trading name of a sole trader based in Leeds, West Yorkshire, UK. Not VAT registered.
@@ -11,13 +11,15 @@ Key facts:
   - Bid packs (bid preparation): Essential from £495 (single lot, standard ITT, up to about five quality questions); Standard from £750 (larger quality section, or PSQ plus ITT); Complete from £995 (multi-lot or complex bids, social value plan included)
   - DPS or dynamic market application: from £395
   - Full framework application: from £795
-  - Bid-ready pack (Central Digital Platform registration done with you, six core policies, one-page capability statement): £195, credited against a later bid pack
+  - Bid-ready pack (Central Digital Platform registration done with you, six core policies, one-page capability statement): £195, credited in full against a paid bid pack ordered within 3 months
   - 'Tender Ready' starter bundle: £295 (bid-ready pack, social value plan add-on and a free tender alert setup call; saves £45)
   - Re-bid bundle: from £575 (lost-bid review plus an Essential bid pack for the re-tender; saves £45)
   - Lost-bid review and re-bid plan: £125 (free for Tendderr's own bid clients)
   - Social value plan: £145 as an add-on, £245 standalone
   - Subcontracting route pack: £195
-- No commission: clients keep 100% of what they win. Prices are "from" prices for a fixed fee agreed before work starts. No VAT added.
+  - Accreditation help: CHAS or another SSIP scheme from £295 (1–4 staff), £395 (5–14 staff) or £495 (15 or more staff), one scheme per job; Cyber Essentials preparation from £195; waste carrier registration help from £95. Scheme, certification and licence fees paid by you to the scheme. No VAT added.
+  - Free bid pack offer: free for the first 20 firms until 31 January 2027; one pack per firm, covering one lot; whole contract value up to about £500,000 excluding VAT, including any extension options; not works or construction contracts; no obligation; 20 of 20 places left (updated by hand)
+- No win fee: clients keep 100% of what they win. Any partner referral fee, including how much it is, is disclosed first, and client details are only passed on with explicit consent. Prices are "from" prices for a fixed fee agreed before work starts. No VAT added.
 - Quotes: send the tender documents to hello@tendderr.com (subject "Tender for a quote"). We'll send a fixed quote within 2 working days of receiving your tender documents.
 - Contract renewal alerts: included free in the tender alert; flags suitable contracts nearing expiry before they're re-tendered.
 - Free tools (run in the browser, nothing stored): tender readiness checker, tender timeline calculator, social value and PPN checklist.
@@ -25,27 +27,29 @@ Key facts:
 
 ## Services
 - [Free Public Sector Tender Alerts for Contractors](https://tendderr.com/services/tender-alerts.html): Free public-sector tender alerts matched by a person to your trade and area, with contract renewal alerts and a free suitability check. England, Wales and NI.
-- [Framework and DPS Application Help, from £395](https://tendderr.com/services/framework-dps-applications.html): Help getting onto public-sector frameworks, DPSs and dynamic markets: from £395 for a DPS or dynamic market, from £795 for a full framework. No commission.
+- [Framework and DPS Application Help, from £395](https://tendderr.com/services/framework-dps-applications.html): Help getting onto public-sector frameworks, DPSs and dynamic markets: from £395 for a DPS or dynamic market, from £795 for a full framework. No win fee.
 - [Bid-Ready Pack: CDP Registration and Tender Policies, £195](https://tendderr.com/services/bid-ready-pack.html): Bid-ready pack, £195: Central Digital Platform registration done with you on a call, six core policies and a one-page capability statement.
-- [Bid Writing for Public Sector Tenders, Fixed Fee](https://tendderr.com/services/bid-preparation.html): Fixed-fee bid writing for public-sector tenders: Essential from £495, Standard from £750, Complete from £995. Fixed quote within 2 working days. No commission.
+- [Bid Writing for Public Sector Tenders, Fixed Fee](https://tendderr.com/services/bid-preparation.html): Fixed-fee bid writing for public-sector tenders: Essential from £495, Standard from £750, Complete from £995. Fixed quote within 2 working days. No win fee.
 - [Lost Tender Review and Re-Bid Plan, £125](https://tendderr.com/services/lost-bid-review.html): Lost a tender? A plain-English review of your assessment summary and a re-bid plan for next time. £125, free for our own bid clients.
 - [Social Value Plan for Tenders, from £145](https://tendderr.com/services/social-value-plan.html): Social value commitments written for your tender, with numbers, owners and reporting dates you can deliver. £145 as an add-on, £245 standalone.
 - [Subcontracting Route Pack: Supply Chain Registration, £195](https://tendderr.com/services/subcontracting-route-pack.html): Too small to bid direct? Find the main contractors winning public work near you and get onto their supply chains. Subcontracting route pack, £195.
-- [Tender Writing and Bid Support Prices](https://tendderr.com/services/): No commission: keep 100% of what you win. Free tender alerts, bid packs from £495, DPS from £395, frameworks from £795, bundles from £295. No VAT added.
+- [Accreditation Help: CHAS, SSIP, Cyber Essentials and Waste Carrier Registration](https://tendderr.com/services/accreditation-help.html): Help preparing CHAS or another SSIP scheme, Cyber Essentials and waste carrier registration applications: from £95. We prepare and check your application with you. No VAT added.
+- [Free Bid Pack for the First 20 Firms, until 31 Jan 2027](https://tendderr.com/services/free-bid-pack.html): A free bid pack for the first 20 firms, until 31 January 2027: one pack per firm, covering one lot. Whole contract value up to about £500,000 excluding VAT, including extensions. Not works or construction contracts. No obligation.
+- [Tender Writing and Bid Support Prices](https://tendderr.com/services/): No win fee: keep 100% of what you win. Free tender alerts, bid packs from £495, DPS from £395, frameworks from £795, bundles from £295. No VAT added.
 
 ## Sectors
 - [Cleaning Tenders and Public Sector Cleaning Contracts](https://tendderr.com/sectors/commercial-cleaning.html): Cleaning tenders from councils, schools, NHS trusts and housing associations in England, Wales and NI. Free tender alerts, fixed-fee bid help, no win fee.
 - [Grounds Maintenance Tenders and Landscaping Contracts](https://tendderr.com/sectors/grounds-maintenance.html): Grounds maintenance and landscaping tenders from councils, schools and housing associations. Free tender alerts, fixed-fee bid help, no win fee.
 - [Property Maintenance Tenders: Repairs and Voids Contracts](https://tendderr.com/sectors/property-maintenance.html): Property maintenance, repairs and voids tenders from housing associations, councils and schools. Free tender alerts, fixed-fee bid help, no win fee.
 - [Construction Tenders for Small Builders and Refurbishment](https://tendderr.com/sectors/minor-construction.html): Construction and refurbishment tenders for small builders: councils, schools, housing associations. Free tender alerts, fixed-fee bid help, no win fee.
-- [Trades Tenders: Electrical, Plumbing, Heating and Roofing](https://tendderr.com/sectors/trades.html): Electrical, plumbing, heating and roofing tenders from housing associations, councils and schools. Free tender alerts, fixed-fee bid help, no commission.
-- [Pest Control Tenders and Public Sector Contracts](https://tendderr.com/sectors/pest-control.html): Pest control tenders from councils, housing associations, schools and NHS trusts in England, Wales and NI. Free tender alerts, fixed-fee bid help, no commission.
-- [Security Guarding and CCTV Tenders](https://tendderr.com/sectors/security.html): Security guarding, key holding and CCTV monitoring tenders in England, Wales and NI: buyers, lots, SIA and NSI requirements. Free alerts, no commission.
-- [Waste Collection and Recycling Tenders](https://tendderr.com/sectors/waste.html): Waste collection and recycling tenders in England, Wales and NI: buyers, lots, carrier registration and permits. Free alerts, fixed fees, no commission.
-- [Fire Safety, Gas and Electrical Compliance Tenders](https://tendderr.com/sectors/fire-electrical.html): Fire safety, gas, heating and electrical compliance tenders: buyers, lots, Gas Safe, NICEIC, NAPIT and BAFE. Free alerts, fixed fees, no commission.
-- [IT Support and Telecoms Tenders for Small Firms](https://tendderr.com/sectors/it-support.html): IT support and telecoms tenders from schools, councils and NHS bodies: lots, Cyber Essentials and PPN 014. Free alerts, fixed fees, no commission.
-- [Facilities Management Tenders: Hard and Soft FM Contracts](https://tendderr.com/sectors/facilities-management.html): Hard and soft FM tenders from NHS trusts, universities, councils and schools. Free tender alerts, fixed-fee bid help, no commission and no win fee.
-- [Public Sector Tenders by Trade: Sectors We Cover](https://tendderr.com/sectors/): Public-sector tenders for cleaning, grounds, maintenance, construction, trades, pest control, security, waste, compliance, IT and FM firms. Free alerts, no commission.
+- [Trades Tenders: Electrical, Plumbing, Heating and Roofing](https://tendderr.com/sectors/trades.html): Electrical, plumbing, heating and roofing tenders from housing associations, councils and schools. Free tender alerts, fixed-fee bid help, no win fee.
+- [Pest Control Tenders and Public Sector Contracts](https://tendderr.com/sectors/pest-control.html): Pest control tenders from councils, housing associations, schools and NHS trusts in England, Wales and NI. Free tender alerts, fixed-fee bid help, no win fee.
+- [Security Guarding and CCTV Tenders](https://tendderr.com/sectors/security.html): Security guarding, key holding and CCTV monitoring tenders in England, Wales and NI: buyers, lots, SIA and NSI requirements. Free alerts, no win fee.
+- [Waste Collection and Recycling Tenders](https://tendderr.com/sectors/waste.html): Waste collection and recycling tenders in England, Wales and NI: buyers, lots, carrier registration and permits. Free alerts, fixed fees, no win fee.
+- [Fire Safety, Gas and Electrical Compliance Tenders](https://tendderr.com/sectors/fire-electrical.html): Fire safety, gas, heating and electrical compliance tenders: buyers, lots, Gas Safe, NICEIC, NAPIT and BAFE. Free alerts, fixed fees, no win fee.
+- [IT Support and Telecoms Tenders for Small Firms](https://tendderr.com/sectors/it-support.html): IT support and telecoms tenders from schools, councils and NHS bodies: lots, Cyber Essentials and PPN 014. Free alerts, fixed fees, no win fee.
+- [Facilities Management Tenders: Hard and Soft FM Contracts](https://tendderr.com/sectors/facilities-management.html): Hard and soft FM tenders from NHS trusts, universities, councils and schools. Free tender alerts, fixed-fee bid help, no win fee and no cut of what you win.
+- [Public Sector Tenders by Trade: Sectors We Cover](https://tendderr.com/sectors/): Public-sector tenders for cleaning, grounds, maintenance, construction, trades, pest control, security, waste, compliance, IT and FM firms. Free alerts, no win fee.
 
 ## Guides
 - [Procurement Act 2023 Explained for Small Suppliers](https://tendderr.com/guides/procurement-act-2023.html): Procurement Act 2023 in plain English for small suppliers: 2026 thresholds, below-threshold rules, assessment summaries, standstill and payment. GOV.UK sourced.

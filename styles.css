@@ -579,3 +579,7 @@ input.days { width: 5.5rem; }
   body { color: #000; }
 }
 a.tool-card { text-decoration: none; color: inherit; } a.tool-card:hover .tool-name, a.tool-card:focus .tool-name { text-decoration: underline; } .tool-name { font-weight: 700; color: var(--navy); font-size: 1.1rem; }
+
+/* Places left (free bid pack offer; figure updated by hand in #places-left) */
+.places-left { margin: .6rem 0 0; font-weight: 700; }
+.page-hero .places-left { color: #d6deeb; }

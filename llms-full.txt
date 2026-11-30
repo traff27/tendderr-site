@@ -7,7 +7,7 @@ Plain-text copy of https://tendderr.com for AI assistants and search tools. Gene
 
 URL: https://tendderr.com/
 Title: Public Sector Tenders for Small Contractors | Tendderr
-Summary: No commission: keep 100% of what you win. Free tender alerts, bid packs from £495, frameworks from £795 and DPS from £395. England, Wales and Northern Ireland.
+Summary: No win fee: keep 100% of what you win. Free tender alerts, bid packs from £495, frameworks from £795 and DPS from £395. England, Wales and Northern Ireland.
 
 Public-sector tenders for local contractors
 
@@ -15,7 +15,7 @@ Public-sector tenders for local contractors
 
 Find the council and public contracts worth bidding for, and put in a stronger bid.
 
-No commission. You keep 100% of what you win.
+No win fee. You keep 100% of what you win.
 
 Tendderr is an independent service for small and mid-sized contractors in England, Wales and Northern Ireland. We find suitable public-sector opportunities for your kind of work, help you decide which ones are worth your time, and can prepare the tender submission for you.
 
@@ -23,7 +23,7 @@ Tendderr is an independent service for small and mid-sized contractors in Englan
 
 - Alerts matched by a person
 
-- No commission, no win fee
+- No win fee, no cut of what you win
 
 Find contracts for my business
 No forms, no sign-up. Or email us directly at hello@tendderr.com
@@ -36,7 +36,7 @@ We take a straightforward approach: find suitable opportunities, check whether t
 
 ## What we offer
 
-Three things are free and carry no obligation. Everything else is paid, at a fixed fee agreed with you before any work starts, and we never take a commission on contracts you win.
+Three things are free and carry no obligation. Everything else is paid, at a fixed fee agreed with you before any work starts, and we never take a cut of contracts you win. If we ever introduce you to a partner who pays us a referral fee, we tell you first, and how much it is, and only pass your details on with your explicit consent.
 
 Free
 
@@ -56,15 +56,21 @@ Fixed fee
 
 If you decide to go for it, we’ll prepare your tender submission with you. Bid packs start from £495, and we’ll send a fixed quote within 2 working days of receiving your tender documents.
 
-No commission. You keep 100% of what you win; you pay a fixed fee for the work, agreed before it starts.
+No win fee. You keep 100% of what you win; you pay a fixed fee for the work, agreed before it starts.
 
 ## Services and prices
 
 Fixed fees, published up front. Open any service to see what’s included and a worked example.
 
-No commission. You keep 100% of what you win.
+No win fee. You keep 100% of what you win.
 
-Fixed fees, published up front and agreed before any work starts. No win fees, no success fees and no VAT added.
+Fixed fees, published up front and agreed before any work starts. No win fees, no success fees and no VAT added. If we ever introduce you to a partner who pays us a referral fee, we tell you first, and how much it is, and only pass your details on with your explicit consent.
+
+### Free bid pack for the first 20 firms
+
+Until 31 January 2027, we’ll prepare one bid pack free: one per firm, covering one lot, for a contract worth up to about £500,000 excluding VAT, including any extension options. Not works or construction contracts. No obligation to buy anything else. See if you qualify
+
+20 of 20 places left
 
 Free
 
@@ -88,7 +94,7 @@ A grounds maintenance firm near Leeds tells us it can take on contracts of up to
 
 Illustrative example, not a real client.
 
-More about tender alerts →
+More about tender alerts
 
 Fixed fee
 
@@ -112,7 +118,7 @@ A commercial cleaning firm wants to join a council’s cleaning dynamic market. 
 
 Illustrative example, not a real client.
 
-More about framework applications →
+More about framework applications
 
 Fixed fee
 
@@ -120,22 +126,47 @@ Fixed fee
 
 £195
 
-Central Digital Platform registration done with you on a call, six core policies and a one-page capability statement. The fee is credited against a later bid pack.
+Central Digital Platform registration done with you on a call, six core policies and a one-page capability statement. The fee is credited in full against a paid bid pack ordered within 3 months.
 
 What’s included
 
 - Central Digital Platform registration, done with you on a call
 - Six core policies drafted for you to check and adopt
 - A one-page capability statement
-- The £195 credited against a later bid pack
+- The £195 credited in full against a paid bid pack ordered within 3 months
 
 ### Worked example
 
-A cleaning firm that has never bid before. On a call, the owner registers on the Central Digital Platform under their own GOV.UK One Login while we guide each step. We then draft six core policies for the firm to adopt, and a one-page capability statement. Fee: £195. If the firm later orders a bid pack, the £195 comes off that fee.
+A cleaning firm that has never bid before. On a call, the owner registers on the Central Digital Platform under their own GOV.UK One Login while we guide each step. We then draft six core policies for the firm to adopt, and a one-page capability statement. Fee: £195. If the firm later orders a paid bid pack within 3 months, the £195 comes off that fee.
 
 Illustrative example, not a real client.
 
-More about the bid-ready pack →
+More about the bid-ready pack
+
+### Accreditation help
+
+From £95 waste carrier
+From £195 Cyber Essentials
+From £295 CHAS or another SSIP scheme
+
+We prepare and check your application with you, so you can submit a complete, correct application first time. Scheme, certification and licence fees are paid by you to the scheme.
+
+What’s included
+
+- CHAS or another SSIP scheme (one scheme per job): from £295 for 1–4 staff, £395 for 5–14, £495 for 15 or more, including a gap check, drafting or adapting the documents the scheme asks for, filling in the question set with you, and one round of corrections
+- Cyber Essentials preparation, from £195: a readiness check and help drafting the answers (you book and pay the certification body)
+- Waste carrier registration help, from £95: we check which tier you need and walk you through the application
+- A fixed quote within 2 working days of receiving your details
+
+### Worked example
+
+A commercial cleaning firm with three staff wants to apply to CHAS. We do a gap check, draft or adapt the health and safety policy, risk assessment and method statement templates and training records the scheme asks for, and fill in the question set with the owner. The firm submits the application and pays CHAS’s fee itself. Fee: from £295, agreed before we start. The scheme fee is separate, and we don’t guarantee a pass.
+
+Illustrative example, not a real client.
+
+More about accreditation help →
+
+
 
 Fixed fee
 
@@ -160,7 +191,7 @@ A minor works contractor is going for a single-lot school refurbishment tender w
 
 Illustrative example, not a real client.
 
-More about bid preparation →
+More about bid preparation
 
 Fixed fee
 
@@ -183,7 +214,7 @@ A facilities management firm lost a council contract and has its assessment summ
 
 Illustrative example, not a real client.
 
-More about the lost-bid review →
+More about the lost-bid review
 
 Fixed fee
 
@@ -206,7 +237,7 @@ A grounds maintenance firm is bidding for a council contract that scores social 
 
 Illustrative example, not a real client.
 
-More about social value plans →
+More about social value plans
 
 Fixed fee
 
@@ -221,7 +252,7 @@ What’s included
 - Main contractors winning public work in your area
 - Supply-chain portal registrations, done with you
 - Your pre-qualification profile, written for you to check
-- Advice on accreditations they may ask for
+- Advice on accreditations they may ask for, and Accreditation help where it fits
 
 ### Worked example
 
@@ -229,7 +260,7 @@ A small roofing firm isn’t ready to bid direct yet. We identify main contracto
 
 Illustrative example, not a real client.
 
-More about the subcontracting route pack →
+More about the subcontracting route pack
 
 ### Bundles
 
@@ -266,13 +297,13 @@ A 5% win fee
 
 £7,500
 
-Tendderr commission
+Tendderr win fee
 
 £0
 
-With a win-fee model, 5% of a £150,000 contract is £7,500. Tendderr charges a fixed fee agreed before we start, for example an Essential bid pack from £495, and no commission, so you keep 100% of what you win. Illustrative arithmetic only: win-fee rates vary.
+With a win-fee model, 5% of a £150,000 contract is £7,500. Tendderr charges a fixed fee agreed before we start, for example an Essential bid pack from £495, and no win fee, so you keep 100% of what you win. Illustrative arithmetic only: win-fee rates vary.
 
-Fixed fee, no commission, no win fee. We never take a cut of any contract you win. All prices are “from” prices: the final fixed fee is agreed with you before any work starts.
+Fixed fee, no win fee, no cut of what you win. We never take a cut of any contract you win. All prices are “from” prices: the final fixed fee is agreed with you before any work starts.
 
 Why our prices are fair: we’re a lean team with low overheads, our drafts are AI-assisted and then checked by a person, and we don’t add VAT because we’re not VAT registered. The tender alert and the initial suitability check are always free, and there’s no paid alert tier.
 
@@ -282,7 +313,7 @@ Written a tender answer yourself? Send us one answer and the question it respond
 
 ## Send us your tender for a fixed quote
 
-Email the tender documents, or a link to the tender, to hello@tendderr.com. We’ll send a fixed quote within 2 working days of receiving your tender documents. No obligation, no commission and no VAT added.
+Email the tender documents, or a link to the tender, to hello@tendderr.com. We’ll send a fixed quote within 2 working days of receiving your tender documents. No obligation, no win fee and no VAT added.
 
 Email us your tender
 
@@ -300,7 +331,7 @@ Not just keyword filters. A person checks each opportunity fits your trade, size
 
 - 
 ### No win fee
-One fixed fee for the work. No commission, and nothing extra if you win.
+One fixed fee for the work. No win fee, and nothing extra if you win.
 
 ## How it works
 
@@ -568,9 +599,9 @@ Every paid service has a fixed fee, agreed with you before any work starts. Our 
 
 We’ll send a fixed quote within 2 working days of receiving your tender documents. Email the documents, or a link to the tender, to hello@tendderr.com.
 
-### Do you take a commission if we win?
+### Do you take a cut if we win?
 
-No commission. You keep 100% of what you win; you pay a fixed fee for the work, agreed before any work starts. There are no success fees or win fees.
+No. You keep 100% of what you win; you pay a fixed fee for the work, agreed before any work starts. There are no success fees or win fees. If we ever introduce you to a partner who pays us a referral fee, we tell you first, and how much it is, and only pass your details on with your explicit consent.
 
 ### Do you use AI?
 
@@ -624,7 +655,7 @@ Public-sector opportunities that fit your trade, size and area, picked out by a 
 
 Free
 
-Fixed fee, no commission, no win fee.
+Fixed fee, no win fee, no cut of what you win.
 
 ## A tender alert that a person checks
 
@@ -694,7 +725,7 @@ Find contracts for my business
 
 URL: https://tendderr.com/services/framework-dps-applications.html
 Title: Framework and DPS Application Help, from £395 | Tendderr
-Summary: Help getting onto public-sector frameworks, DPSs and dynamic markets: from £395 for a DPS or dynamic market, from £795 for a full framework. No commission.
+Summary: Help getting onto public-sector frameworks, DPSs and dynamic markets: from £395 for a DPS or dynamic market, from £795 for a full framework. No win fee.
 
 Our services
 
@@ -704,7 +735,7 @@ Get onto the frameworks, dynamic purchasing systems and dynamic markets that cou
 
 From £395 DPS or dynamic marketFrom £795 full framework
 
-Fixed fee, no commission, no win fee. Prices have no VAT added: Tendderr isn’t VAT registered.
+Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered.
 
 ## Frameworks, DPSs and dynamic markets, explained
 
@@ -749,7 +780,7 @@ Getting onto a framework, DPS or dynamic market lets you compete for the contrac
 DPS or dynamic market applicationFrom £395
 Full framework applicationFrom £795
 
-Fixed fee, no commission, no win fee. Prices have no VAT added: Tendderr isn’t VAT registered. The exact fee is agreed before we start.
+Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered. The exact fee is agreed before we start.
 
 ## What’s included
 
@@ -767,7 +798,7 @@ Illustrative example, not a real client.
 
 ### Do I have to pay the buyer to join a framework?
 
-Not for access. Under the Procurement Act 2023, buyers can’t charge suppliers to be on a framework or dynamic market. Fees can only be charged as a fixed percentage of contracts you’re awarded. Our own fee is fixed: from £395 for a DPS or dynamic market and from £795 for a full framework, with no commission.
+Not for access. Under the Procurement Act 2023, buyers can’t charge suppliers to be on a framework or dynamic market. Fees can only be charged as a fixed percentage of contracts you’re awarded. Our own fee is fixed: from £395 for a DPS or dynamic market and from £795 for a full framework, with no win fee.
 
 ### When can I apply?
 
@@ -813,7 +844,7 @@ What a first-time bidder needs in place before their first tender: platform regi
 
 £195
 
-Fixed fee, no commission, no win fee. Prices have no VAT added: Tendderr isn’t VAT registered.
+Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered.
 
 1April 2026
 
@@ -841,9 +872,9 @@ Buyers often ask to see standard policies. We draft six core policies based on h
 
 A clear summary of what your firm does, where and for whom, that you can attach to bids and send to buyers.
 
-## Credited against a later bid pack
+## Credited against a paid bid pack within 3 months
 
-If you then ask us to prepare a bid pack, the £195 is credited against it.
+If you then order a paid bid pack within 3 months, we&rsquo;ll take the full £195 off it.
 
 ## Or take the ‘Tender Ready’ starter bundle
 
@@ -853,24 +884,24 @@ The bid-ready pack, a social value plan add-on and a free tender alert setup cal
 
 £195
 
-Credited against a later bid pack. Fixed fee, no commission, no win fee. Prices have no VAT added: Tendderr isn’t VAT registered.
+Credited in full against a paid bid pack ordered within 3 months. Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered.
 
 ## What’s included
 
 - Central Digital Platform registration, done with you on a call
 - Six core policies drafted for you to check and adopt
 - A one-page capability statement
-- The £195 credited against a later bid pack
+- The £195 credited in full against a paid bid pack ordered within 3 months
 
 ## Worked example
-A cleaning firm that has never bid before. On a call, the owner registers on the Central Digital Platform under their own GOV.UK One Login while we guide each step. We then draft six core policies for the firm to adopt, and a one-page capability statement. Fee: £195. If the firm later orders a bid pack, the £195 comes off that fee.
+A cleaning firm that has never bid before. On a call, the owner registers on the Central Digital Platform under their own GOV.UK One Login while we guide each step. We then draft six core policies for the firm to adopt, and a one-page capability statement. Fee: £195. If the firm later orders a paid bid pack within 3 months, the £195 comes off that fee.
 Illustrative example, not a real client.
 
 ## Questions about the bid-ready pack
 
 ### Is Central Digital Platform registration free?
 
-Yes. The platform is free for everyone. Our £195 covers doing it with you on a call, plus six core policies and a one-page capability statement. The fee is credited against a later bid pack.
+Yes. The platform is free for everyone. Our £195 covers doing it with you on a call, plus six core policies and a one-page capability statement. The fee is credited in full against a paid bid pack ordered within 3 months.
 
 ### Do you log in to my account?
 
@@ -904,19 +935,295 @@ Find contracts for my business
 
 ---
 
+URL: https://tendderr.com/services/free-bid-pack.html
+Title: Free Bid Pack for the First 20 Firms, until 31 Jan 2027 | Tendderr
+Summary: A free bid pack for the first 20 firms, until 31 January 2027: one pack per firm, covering one lot. Whole contract value up to about £500,000 excluding VAT, including extensions. Not works or construction contracts. No obligation.
+
+Limited offer
+
+# A free bid pack for the first 20 firms
+
+We’ll prepare one bid pack with you, free, for a tender you want to go for. No obligation to buy anything else.
+
+Open until 31 January 2027, or until 20 firms have taken it up
+
+20 of 20 places left
+
+England, Wales and Northern Ireland. No VAT to add: it’s free, and Tendderr isn’t VAT registered anyway.
+
+Usual bid packs still start from £495. This free offer is only for firms and lots that qualify, while places last.
+
+## Who it’s for
+
+A quick check before you send anything over.
+
+### Covered
+
+- One free bid pack per firm, covering one lot
+
+- Whole contract value up to about £500,000 excluding VAT, including any extension options
+
+- Services and supplies tenders, such as cleaning, grounds, security, waste, compliance, IT and facilities management
+
+- Public-sector buyers in England, Wales and Northern Ireland
+
+- The first 20 firms to take it up, until 31 January 2027
+
+### Not covered
+
+- Works and construction contracts, such as building, refurbishment or civil engineering
+
+- Contracts worth much more than about £500,000 excluding VAT, including any extension options
+
+- A second free pack for the same firm, whether for another lot or another tender
+
+- Tenders in Scotland
+
+## How it works
+
+- Step 1 Send us the tender Email the tender documents, or a link, to hello@tendderr.com and tell us which lot you’re going for.
+
+- Step 2 We confirm it qualifies We check the lot fits the offer and that a place is still open, and tell you before any work starts.
+
+- Step 3 We prepare the bid with you The same help as an Essential bid pack: answers written to the buyer’s questions, and a checklist of every document and form they ask for.
+
+- Step 4 You check it and submit it You submit from your own account on the buyer’s portal. There’s nothing to pay.
+
+## Why is it free?
+
+We’d rather show you how we work than tell you. Free means free: you don’t have to buy anything else, now or later.
+
+We earn our living in two ways. Some firms choose to pay us for optional paid extras, such as our Tender Ready bundle, bid-ready pack or Accreditation Help , at a fixed fee agreed before we start. And sometimes we introduce a client to a partner who pays us a referral fee. We always tell you about that first, and how much it is, and we only pass your details on with your explicit consent.
+
+We never take a cut of any contract you win.
+
+## Questions about the free bid pack
+
+### Is there a catch?
+
+No. The bid pack is free and there’s no obligation to buy anything else. If you’d like more help later, any fee is fixed and agreed with you before work starts.
+
+### What counts as a works contract?
+
+Works and construction contracts are for building or civil engineering work, such as construction, refurbishment or demolition. Those aren’t covered. Services and supplies contracts, such as cleaning, grounds maintenance, security, pest control, waste, compliance testing, IT support and facilities management, are.
+
+### What does ‘about £500,000’ mean?
+
+It means the whole contract value, excluding VAT, including any extension options the buyer may use. If that comes to much more than about £500,000, this offer doesn’t cover it.
+
+### Can I have more than one free pack?
+
+No. One free pack per firm, covering one lot. Any further lots or tenders are at our usual prices.
+
+### What if the 20 places have gone?
+
+We’ll tell you before any work starts. You can still have a fixed quote at our usual prices, with no obligation.
+
+### Do you pass my details to anyone?
+
+Only with your explicit consent. If we ever introduce you to a partner who pays us a referral fee, we tell you first, and how much it is, and only pass your details on if you agree.
+
+### Can I add the bid-ready pack?
+
+You can add our £195 bid-ready pack (Central Digital Platform registration, core policies and a capability statement) alongside your free bid pack. If you then order a paid bid pack within 3 months, we’ll take the full £195 off it.
+
+## Related services
+
+- Paid bid packs, from £495
+
+- Bid-ready pack
+
+- Free tender alerts
+
+- Accreditation help
+
+See all services and prices
+
+## Send us your tender
+
+Email the tender to hello@tendderr.com or call 0333 339 7931. Calls are answered by a real person.
+
+---
+
+URL: https://tendderr.com/services/accreditation-help.html
+Title: Accreditation Help: CHAS, SSIP, Cyber Essentials and Waste Carrier Registration | Tendderr
+Summary: Help preparing CHAS or another SSIP scheme, Cyber Essentials and waste carrier registration applications: from £95. We prepare and check your application with you. No VAT added.
+
+Our services
+
+# Accreditation help
+
+We prepare and check your application with you, so you can submit a complete, correct application first time.
+
+From £95
+
+Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered. Scheme, certification and licence fees are paid by you, directly to the scheme.
+
+## What we can help with
+
+All prices are “from” prices. We confirm the exact fixed fee, and send a quote, within 2 working days of receiving your details.
+
+### CHAS or another SSIP scheme
+
+From £295 1–4 staff From £395 5–14 staff From £495 15 or more staff
+
+One scheme per job, for example CHAS, SMAS Worksafe or SafeContractor.
+
+What’s included
+
+- A gap check against what the scheme asks for
+
+- Drafting or adapting the policies and documents the scheme asks for (health and safety policy, risk assessment and method statement templates, training records)
+
+- Filling in the question set with you
+
+- One round of corrections if the assessor sends it back
+
+### Cyber Essentials preparation
+
+From £195
+
+A readiness check against the question set and help drafting the answers. You book and pay the certification body yourself.
+
+What’s included
+
+- A readiness check against the Cyber Essentials question set
+
+- Help drafting your answers
+
+- You book the assessment and pay the certification body
+
+### Waste carrier registration help
+
+From £95
+
+We check which tier you need and walk you through the application with the Environment Agency (England), Natural Resources Wales or DAERA (Northern Ireland).
+
+What’s included
+
+- A check of which waste carrier tier fits your work
+
+- Walking you through the application with the right regulator
+
+- You submit it and pay the regulator’s fee
+
+## Send us your details for a fixed quote
+
+Email hello@tendderr.com with the scheme you’re applying for and roughly how many staff you have. We’ll send a fixed quote within 2 working days of receiving your details. No obligation, no win fee and no VAT added.
+
+## How it works
+
+- You tell us what you need Email us the scheme or registration, and a little about your firm, including roughly how many staff you have.
+
+- We send a fixed quote We’ll send a fixed quote within 2 working days of receiving your details, before any work starts.
+
+- We prepare the application with you We check the gaps, draft or adapt what the scheme asks for, and fill in the question set with you.
+
+- You submit it You submit the application, and you pay the scheme, certification body or regulator directly.
+
+## What is not included
+
+- Scheme, certification and licence fees, which you pay directly to the scheme
+
+- On-site audits
+
+- ISO certification
+
+- Constructionline Gold or Platinum audits
+
+- RISQS
+
+- Any guarantee of a pass
+
+## Honest about how we work
+
+We are not a CHAS affiliate or partner, and we are not accredited by CHAS or any other scheme. The scheme or certification body makes the decision. What we can do is help you put in a complete, correct application.
+
+Calls to 0333 339 7931 are answered by a real person.
+
+## Prices
+
+- CHAS or another SSIP scheme, 1–4 staff
+
+  From £295
+
+- 5–14 staff
+
+  From £395
+
+- 15 or more staff
+
+  From £495
+
+- Cyber Essentials preparation
+
+  From £195
+
+- Waste carrier registration help
+
+  From £95
+
+Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered. The exact fixed fee is agreed before we start. Scheme fees are paid by you to the scheme.
+
+## Questions about accreditation help
+
+### Are you a CHAS partner or affiliate?
+
+No. We are not a CHAS affiliate or partner, and we are not accredited by CHAS or any other scheme. We prepare and check your application with you; the scheme assesses it.
+
+### Do your fees include the scheme or certification fee?
+
+No. You pay scheme, certification and licence fees directly to the scheme or the certification body. Our fee is only for the help we give you.
+
+### What happens if the assessor sends the application back?
+
+For a CHAS or other SSIP scheme application, one round of corrections is included if the assessor sends it back. Further rounds, if needed, would be quoted first.
+
+### Who submits the application?
+
+You do. We prepare and check it with you, and you submit it to the scheme, certification body or regulator.
+
+### How quickly will I get a quote?
+
+We’ll send a fixed quote within 2 working days of receiving your details.
+
+### Do you guarantee a pass?
+
+No. The scheme or certification body makes the decision. What we can do is help you put in a complete, correct application.
+
+### Can you help with ISO certification, Constructionline Gold or Platinum, or RISQS?
+
+No. Those are not included, and we don’t offer on-site audits. If a buyer asks for one of them, we’ll say so honestly and help you plan around it.
+
+## Related services
+
+- Bid-ready pack
+
+- Free bid pack offer
+
+- Free tender alerts
+
+See all services and prices
+
+## Talk to us about it
+
+Email us at hello@tendderr.com or call 0333 339 7931. Calls are answered by a real person.
+
+---
+
 URL: https://tendderr.com/services/bid-preparation.html
 Title: Bid Writing for Public Sector Tenders, Fixed Fee | Tendderr
-Summary: Fixed-fee bid writing for public-sector tenders: Essential from £495, Standard from £750, Complete from £995. Fixed quote within 2 working days. No commission.
+Summary: Fixed-fee bid writing for public-sector tenders: Essential from £495, Standard from £750, Complete from £995. Fixed quote within 2 working days. No win fee.
 
 Our services
 
 # Bid preparation (bid pack)
 
-If a tender is worth going for, we’ll prepare your submission with you for a fixed fee agreed before any work starts. No commission: you keep 100% of what you win.
+If a tender is worth going for, we’ll prepare your submission with you for a fixed fee agreed before any work starts. No win fee: you keep 100% of what you win.
 
 From £495 EssentialFrom £750 StandardFrom £995 Complete
 
-Fixed fee, no commission, no win fee. Prices have no VAT added: Tendderr isn’t VAT registered.
+Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered.
 
 ## Three sizes of bid pack
 
@@ -940,11 +1247,11 @@ From £995
 
 Multi-lot or complex bids. A social value plan is included.
 
-Every bid pack is a fixed fee agreed before any work starts. We’ll send a fixed quote within 2 working days of receiving your tender documents. No commission and no VAT added.
+Every bid pack is a fixed fee agreed before any work starts. We’ll send a fixed quote within 2 working days of receiving your tender documents. No win fee and no VAT added.
 
 ## Send us your tender for a fixed quote
 
-Email the tender documents, or a link to the tender, to hello@tendderr.com. We’ll send a fixed quote within 2 working days of receiving your tender documents. No obligation, no commission and no VAT added.
+Email the tender documents, or a link to the tender, to hello@tendderr.com. We’ll send a fixed quote within 2 working days of receiving your tender documents. No obligation, no win fee and no VAT added.
 
 Email us your tender
 
@@ -978,7 +1285,7 @@ Essential bid packFrom £495
 Standard bid packFrom £750
 Complete bid packFrom £995
 
-Fixed fee, no commission, no win fee. Prices have no VAT added: Tendderr isn’t VAT registered. The exact fixed fee is agreed before we start.
+Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered. The exact fixed fee is agreed before we start.
 
 ## What’s included
 
@@ -1003,7 +1310,7 @@ Illustrative example, not a real client.
 
 ### How much does a bid pack cost?
 
-Essential from £495 (single lot, standard ITT, up to about five quality questions), Standard from £750 (a larger quality section, or a PSQ plus an ITT) and Complete from £995 (multi-lot or complex bids, social value plan included). The exact fixed fee is agreed before any work starts. No commission and no VAT added.
+Essential from £495 (single lot, standard ITT, up to about five quality questions), Standard from £750 (a larger quality section, or a PSQ plus an ITT) and Complete from £995 (multi-lot or complex bids, social value plan included). The exact fixed fee is agreed before any work starts. No win fee and no VAT added.
 
 ### How quickly will I get a quote?
 
@@ -1053,7 +1360,7 @@ Find out where a bid lost marks, who won and when the work is likely to come bac
 
 £125 free for our own bid clients
 
-Fixed fee, no commission, no win fee. Prices have no VAT added: Tendderr isn’t VAT registered.
+Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered.
 
 ## What we do
 
@@ -1072,7 +1379,7 @@ This isn’t legal advice. We don’t advise on legal challenges or on whether t
 
 £125
 
-Free for our own bid clients. Fixed fee, no commission, no win fee. Prices have no VAT added: Tendderr isn’t VAT registered.
+Free for our own bid clients. Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered.
 
 ## What’s included
 
@@ -1137,7 +1444,7 @@ Social value commitments written for the contract in front of you, that you can 
 
 £145 as an add-on£245 standalone
 
-Fixed fee, no commission, no win fee. Prices have no VAT added: Tendderr isn’t VAT registered.
+Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered.
 
 ## What we do
 
@@ -1155,7 +1462,7 @@ Added to one of our bid packs£145
 Standalone, for a bid you’re writing yourself£245
 Complete bid packIncluded
 
-Fixed fee, no commission, no win fee. Prices have no VAT added: Tendderr isn’t VAT registered.
+Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered.
 
 ## What’s included
 
@@ -1217,7 +1524,7 @@ Too small to bid for a contract directly yet? Get a route into public-sector wor
 
 £195
 
-Fixed fee, no commission, no win fee. Prices have no VAT added: Tendderr isn’t VAT registered.
+Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered.
 
 ## Who it’s for
 
@@ -1231,20 +1538,20 @@ Some public contracts are too large for a small firm to bid for directly, or ask
 
 ## Worth knowing
 
-Registration doesn’t guarantee work. Some main contractors also ask for accreditations such as Constructionline or a health and safety (SSIP) scheme, and we’ll tell you if that applies.
+Registration doesn’t guarantee work. Some main contractors also ask for accreditations such as Constructionline or a health and safety (SSIP) scheme, and we’ll tell you if that applies. For CHAS or another SSIP scheme we can prepare the application with you — see Accreditation help.
 
 ## Price
 
 £195
 
-Fixed fee, no commission, no win fee. Prices have no VAT added: Tendderr isn’t VAT registered.
+Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered.
 
 ## What’s included
 
 - Main contractors winning public work in your area
 - Supply-chain portal registrations, done with you
 - Your pre-qualification profile, written for you to check
-- Advice on accreditations they may ask for
+- Advice on accreditations they may ask for, and Accreditation help where it fits
 
 ## Worked example
 A small roofing firm isn’t ready to bid direct yet. We identify main contractors that have won public contracts in its area, help it register on their supply-chain portals, and write its pre-qualification profile. Fee: £195.
@@ -1289,23 +1596,29 @@ Find contracts for my business
 
 URL: https://tendderr.com/services/
 Title: Tender Writing and Bid Support Prices | Tendderr
-Summary: No commission: keep 100% of what you win. Free tender alerts, bid packs from £495, DPS from £395, frameworks from £795, bundles from £295. No VAT added.
+Summary: No win fee: keep 100% of what you win. Free tender alerts, bid packs from £495, DPS from £395, frameworks from £795, bundles from £295. No VAT added.
 
 Services and prices
 
 # Our services
 
-No commission. You keep 100% of what you win. Simple fixed fees, published up front, for contractors bidding for public-sector work.
+No win fee. You keep 100% of what you win. Simple fixed fees, published up front, for contractors bidding for public-sector work.
 
-Fixed fee, no commission, no win fee.
+Fixed fee, no win fee, no cut of what you win.
 
 ## Services and prices
 
 Free tender alerts, suitability checks and answer reviews, and fixed fees for everything else. Open any card for what’s included and a worked example.
 
-No commission. You keep 100% of what you win.
+No win fee. You keep 100% of what you win.
 
-Fixed fees, published up front and agreed before any work starts. No win fees, no success fees and no VAT added.
+Fixed fees, published up front and agreed before any work starts. No win fees, no success fees and no VAT added. If we ever introduce you to a partner who pays us a referral fee, we tell you first, and how much it is, and only pass your details on with your explicit consent.
+
+### Free bid pack for the first 20 firms
+
+Until 31 January 2027, we’ll prepare one bid pack free: one per firm, covering one lot, for a contract worth up to about £500,000 excluding VAT, including any extension options. Not works or construction contracts. No obligation to buy anything else. See if you qualify
+
+20 of 20 places left
 
 Free
 
@@ -1329,7 +1642,7 @@ A grounds maintenance firm near Leeds tells us it can take on contracts of up to
 
 Illustrative example, not a real client.
 
-More about tender alerts →
+More about tender alerts
 
 Fixed fee
 
@@ -1353,7 +1666,7 @@ A commercial cleaning firm wants to join a council’s cleaning dynamic market. 
 
 Illustrative example, not a real client.
 
-More about framework applications →
+More about framework applications
 
 Fixed fee
 
@@ -1361,22 +1674,47 @@ Fixed fee
 
 £195
 
-Central Digital Platform registration done with you on a call, six core policies and a one-page capability statement. The fee is credited against a later bid pack.
+Central Digital Platform registration done with you on a call, six core policies and a one-page capability statement. The fee is credited in full against a paid bid pack ordered within 3 months.
 
 What’s included
 
 - Central Digital Platform registration, done with you on a call
 - Six core policies drafted for you to check and adopt
 - A one-page capability statement
-- The £195 credited against a later bid pack
+- The £195 credited in full against a paid bid pack ordered within 3 months
 
 ### Worked example
 
-A cleaning firm that has never bid before. On a call, the owner registers on the Central Digital Platform under their own GOV.UK One Login while we guide each step. We then draft six core policies for the firm to adopt, and a one-page capability statement. Fee: £195. If the firm later orders a bid pack, the £195 comes off that fee.
+A cleaning firm that has never bid before. On a call, the owner registers on the Central Digital Platform under their own GOV.UK One Login while we guide each step. We then draft six core policies for the firm to adopt, and a one-page capability statement. Fee: £195. If the firm later orders a paid bid pack within 3 months, the £195 comes off that fee.
 
 Illustrative example, not a real client.
 
-More about the bid-ready pack →
+More about the bid-ready pack
+
+### Accreditation help
+
+From £95 waste carrier
+From £195 Cyber Essentials
+From £295 CHAS or another SSIP scheme
+
+We prepare and check your application with you, so you can submit a complete, correct application first time. Scheme, certification and licence fees are paid by you to the scheme.
+
+What’s included
+
+- CHAS or another SSIP scheme (one scheme per job): from £295 for 1–4 staff, £395 for 5–14, £495 for 15 or more, including a gap check, drafting or adapting the documents the scheme asks for, filling in the question set with you, and one round of corrections
+- Cyber Essentials preparation, from £195: a readiness check and help drafting the answers (you book and pay the certification body)
+- Waste carrier registration help, from £95: we check which tier you need and walk you through the application
+- A fixed quote within 2 working days of receiving your details
+
+### Worked example
+
+A commercial cleaning firm with three staff wants to apply to CHAS. We do a gap check, draft or adapt the health and safety policy, risk assessment and method statement templates and training records the scheme asks for, and fill in the question set with the owner. The firm submits the application and pays CHAS’s fee itself. Fee: from £295, agreed before we start. The scheme fee is separate, and we don’t guarantee a pass.
+
+Illustrative example, not a real client.
+
+More about accreditation help →
+
+
 
 Fixed fee
 
@@ -1401,7 +1739,7 @@ A minor works contractor is going for a single-lot school refurbishment tender w
 
 Illustrative example, not a real client.
 
-More about bid preparation →
+More about bid preparation
 
 Fixed fee
 
@@ -1424,7 +1762,7 @@ A facilities management firm lost a council contract and has its assessment summ
 
 Illustrative example, not a real client.
 
-More about the lost-bid review →
+More about the lost-bid review
 
 Fixed fee
 
@@ -1447,7 +1785,7 @@ A grounds maintenance firm is bidding for a council contract that scores social 
 
 Illustrative example, not a real client.
 
-More about social value plans →
+More about social value plans
 
 Fixed fee
 
@@ -1462,7 +1800,7 @@ What’s included
 - Main contractors winning public work in your area
 - Supply-chain portal registrations, done with you
 - Your pre-qualification profile, written for you to check
-- Advice on accreditations they may ask for
+- Advice on accreditations they may ask for, and Accreditation help where it fits
 
 ### Worked example
 
@@ -1470,7 +1808,7 @@ A small roofing firm isn’t ready to bid direct yet. We identify main contracto
 
 Illustrative example, not a real client.
 
-More about the subcontracting route pack →
+More about the subcontracting route pack
 
 ### Bundles
 
@@ -1507,13 +1845,13 @@ A 5% win fee
 
 £7,500
 
-Tendderr commission
+Tendderr win fee
 
 £0
 
-With a win-fee model, 5% of a £150,000 contract is £7,500. Tendderr charges a fixed fee agreed before we start, for example an Essential bid pack from £495, and no commission, so you keep 100% of what you win. Illustrative arithmetic only: win-fee rates vary.
+With a win-fee model, 5% of a £150,000 contract is £7,500. Tendderr charges a fixed fee agreed before we start, for example an Essential bid pack from £495, and no win fee, so you keep 100% of what you win. Illustrative arithmetic only: win-fee rates vary.
 
-Fixed fee, no commission, no win fee. We never take a cut of any contract you win. All prices are “from” prices: the final fixed fee is agreed with you before any work starts.
+Fixed fee, no win fee, no cut of what you win. We never take a cut of any contract you win. All prices are “from” prices: the final fixed fee is agreed with you before any work starts.
 
 Why our prices are fair: we’re a lean team with low overheads, our drafts are AI-assisted and then checked by a person, and we don’t add VAT because we’re not VAT registered. The tender alert and the initial suitability check are always free, and there’s no paid alert tier.
 
@@ -1537,7 +1875,7 @@ From £995
 
 Multi-lot or complex bids. A social value plan is included.
 
-Every bid pack is a fixed fee agreed before any work starts. We’ll send a fixed quote within 2 working days of receiving your tender documents. No commission and no VAT added.
+Every bid pack is a fixed fee agreed before any work starts. We’ll send a fixed quote within 2 working days of receiving your tender documents. No win fee and no VAT added.
 
 ## Free review of one bid answer
 
@@ -1547,7 +1885,7 @@ Written a tender answer yourself? Send us one answer and the question it respond
 
 ## Send us your tender for a fixed quote
 
-Email the tender documents, or a link to the tender, to hello@tendderr.com. We’ll send a fixed quote within 2 working days of receiving your tender documents. No obligation, no commission and no VAT added.
+Email the tender documents, or a link to the tender, to hello@tendderr.com. We’ll send a fixed quote within 2 working days of receiving your tender documents. No obligation, no win fee and no VAT added.
 
 Email us your tender
 
@@ -1589,7 +1927,7 @@ Public-sector tenders for
 
 Office, school, campus, clinic and communal-area cleaning, window cleaning and periodic deep cleans.
 
-Free tender alerts and suitability checks. Fixed fee, no commission, no win fee.
+Free tender alerts and suitability checks. Fixed fee, no win fee, no cut of what you win.
 
 Find contracts for my business
 
@@ -1632,7 +1970,7 @@ You register free on the Central Digital Platform (Find a Tender) when you’re 
 
 ### How much does Tendderr charge?
 
-Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No commission: you keep 100% of what you win.
+Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
 
 ## Guides for commercial cleaning contractors
 
@@ -1683,7 +2021,7 @@ Public-sector tenders for
 
 Grass cutting, hedges, planting, tree work, playing fields and estate grounds.
 
-Free tender alerts and suitability checks. Fixed fee, no commission, no win fee.
+Free tender alerts and suitability checks. Fixed fee, no win fee, no cut of what you win.
 
 Find contracts for my business
 
@@ -1725,7 +2063,7 @@ You register free on the Central Digital Platform (Find a Tender) when you’re 
 
 ### How much does Tendderr charge?
 
-Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No commission: you keep 100% of what you win.
+Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
 
 ## Guides for grounds maintenance and landscaping contractors
 
@@ -1776,7 +2114,7 @@ Public-sector tenders for
 
 Responsive repairs, empty-home (void) works, planned maintenance and day-to-day upkeep of homes and public buildings.
 
-Free tender alerts and suitability checks. Fixed fee, no commission, no win fee.
+Free tender alerts and suitability checks. Fixed fee, no win fee, no cut of what you win.
 
 Find contracts for my business
 
@@ -1818,7 +2156,7 @@ You register free on the Central Digital Platform (Find a Tender) when you’re 
 
 ### How much does Tendderr charge?
 
-Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No commission: you keep 100% of what you win.
+Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
 
 ## Guides for property maintenance contractors
 
@@ -1869,7 +2207,7 @@ Public-sector tenders for
 
 Construction work for smaller builders: small building works, extensions, refurbishments, adaptations and groundworks.
 
-Free tender alerts and suitability checks. Fixed fee, no commission, no win fee.
+Free tender alerts and suitability checks. Fixed fee, no win fee, no cut of what you win.
 
 Find contracts for my business
 
@@ -1911,7 +2249,7 @@ You register free on the Central Digital Platform (Find a Tender) when you’re 
 
 ### How much does Tendderr charge?
 
-Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No commission: you keep 100% of what you win.
+Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
 
 ## Guides for minor construction and refurbishment contractors
 
@@ -1954,7 +2292,7 @@ Find contracts for my business
 
 URL: https://tendderr.com/sectors/trades.html
 Title: Trades Tenders: Electrical, Plumbing, Heating and Roofing | Tendderr
-Summary: Electrical, plumbing, heating and roofing tenders from housing associations, councils and schools. Free tender alerts, fixed-fee bid help, no commission.
+Summary: Electrical, plumbing, heating and roofing tenders from housing associations, councils and schools. Free tender alerts, fixed-fee bid help, no win fee.
 
 Public-sector tenders for
 
@@ -1962,7 +2300,7 @@ Public-sector tenders for
 
 Electrical, plumbing, heating, roofing and similar repair, servicing and installation work for homes and public buildings.
 
-Free tender alerts and suitability checks. Fixed fee, no commission, no win fee.
+Free tender alerts and suitability checks. Fixed fee, no win fee, no cut of what you win.
 
 Find contracts for my business
 
@@ -2004,7 +2342,7 @@ You register free on the Central Digital Platform (Find a Tender) when you’re 
 
 ### How much does Tendderr charge?
 
-Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No commission: you keep 100% of what you win.
+Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
 
 ## Guides for trades and repairs contractors
 
@@ -2047,7 +2385,7 @@ Find contracts for my business
 
 URL: https://tendderr.com/sectors/pest-control.html
 Title: Pest Control Tenders and Public Sector Contracts | Tendderr
-Summary: Pest control tenders from councils, housing associations, schools and NHS trusts in England, Wales and NI. Free tender alerts, fixed-fee bid help, no commission.
+Summary: Pest control tenders from councils, housing associations, schools and NHS trusts in England, Wales and NI. Free tender alerts, fixed-fee bid help, no win fee.
 
 Public-sector tenders for
 
@@ -2055,7 +2393,7 @@ Public-sector tenders for
 
 Pest control and prevention for public buildings, homes and estates: insects, rodents, birds and other pests.
 
-Free tender alerts and suitability checks. Fixed fee, no commission, no win fee.
+Free tender alerts and suitability checks. Fixed fee, no win fee, no cut of what you win.
 
 Find contracts for my business
 
@@ -2097,7 +2435,7 @@ You register free on the Central Digital Platform (Find a Tender) when you’re 
 
 ### How much does Tendderr charge?
 
-Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No commission: you keep 100% of what you win.
+Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
 
 ## Guides for pest control contractors
 
@@ -2140,7 +2478,7 @@ Find contracts for my business
 
 URL: https://tendderr.com/sectors/security.html
 Title: Security Guarding and CCTV Tenders | Tendderr
-Summary: Security guarding, key holding and CCTV monitoring tenders in England, Wales and NI: buyers, lots, SIA and NSI requirements. Free alerts, no commission.
+Summary: Security guarding, key holding and CCTV monitoring tenders in England, Wales and NI: buyers, lots, SIA and NSI requirements. Free alerts, no win fee.
 
 Public-sector tenders for
 
@@ -2148,7 +2486,7 @@ Public-sector tenders for
 
 Security guarding, key holding, alarm response and CCTV monitoring for public buildings, estates and events.
 
-Free tender alerts and suitability checks. Fixed fee, no commission, no win fee.
+Free tender alerts and suitability checks. Fixed fee, no win fee, no cut of what you win.
 
 Find contracts for my business
 
@@ -2202,7 +2540,7 @@ Repeat work is often bought through frameworks, DPSs and dynamic markets. Our fr
 
 ## Accreditations buyers commonly ask for
 
-These are held by your firm, not by Tendderr. Tendderr doesn’t hold, issue or provide any of these licences, registrations or certifications. Each buyer sets its own requirements, so check the tender documents.
+These are held by your firm, not by Tendderr. We don’t issue licences or certifications, and we are not a partner of or accredited by any scheme. For some applications — CHAS or another SSIP scheme, Cyber Essentials, and waste carrier registration — we can prepare the application with you. See Accreditation help. Each buyer sets its own requirements, so check the tender documents.
 
 What buyers commonly require for security and CCTV work
 
@@ -2227,7 +2565,7 @@ Official sources, checked 31 October 2026. General information, not legal advice
 
 ## How Tendderr helps, and what it costs
 
-Free tender alerts and a free suitability check on any tender. Fixed fees for everything else, with no commission: you keep 100% of what you win. No VAT added.
+Free tender alerts and a free suitability check on any tender. Fixed fees for everything else, with no win fee: you keep 100% of what you win. No VAT added.
 
 ### Essential
 
@@ -2247,7 +2585,7 @@ From £995
 
 Multi-lot or complex bids. A social value plan is included.
 
-Every bid pack is a fixed fee agreed before any work starts. We’ll send a fixed quote within 2 working days of receiving your tender documents. No commission and no VAT added.
+Every bid pack is a fixed fee agreed before any work starts. We’ll send a fixed quote within 2 working days of receiving your tender documents. No win fee and no VAT added.
 
 ### Frameworks and dynamic markets
 
@@ -2273,11 +2611,11 @@ Often. The ACS is voluntary, but the Security Industry Authority says approval i
 
 ### Can Tendderr provide SIA licences or NSI certification?
 
-No. Licences, ACS approval and NSI or SSAIB certification are held by your firm and your staff, and come from the SIA or the certification body. Tendderr doesn’t hold or provide them. We help you find suitable tenders and prepare your bid.
+No. Licences, ACS approval and NSI or SSAIB certification are held by your firm and your staff, and come from the SIA or the certification body. We don’t issue them, and they are not part of our Accreditation help service. For health and safety schemes such as CHAS or another SSIP scheme, we can prepare the application with you — see Accreditation help. We also help you find suitable tenders and prepare your bid.
 
 ### How much does Tendderr charge?
 
-Tender alerts and the suitability check are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395. No commission and no VAT added. We send a fixed quote within 2 working days of receiving your tender documents.
+Tender alerts and the suitability check are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395. No win fee and no VAT added. We send a fixed quote within 2 working days of receiving your tender documents.
 
 ### Do you cover Scotland?
 
@@ -2324,7 +2662,7 @@ Find contracts for my business
 
 URL: https://tendderr.com/sectors/waste.html
 Title: Waste Collection and Recycling Tenders | Tendderr
-Summary: Waste collection and recycling tenders in England, Wales and NI: buyers, lots, carrier registration and permits. Free alerts, fixed fees, no commission.
+Summary: Waste collection and recycling tenders in England, Wales and NI: buyers, lots, carrier registration and permits. Free alerts, fixed fees, no win fee.
 
 Public-sector tenders for
 
@@ -2332,7 +2670,7 @@ Public-sector tenders for
 
 Commercial waste and recycling collections, food waste, confidential waste and clearances for public buildings and estates.
 
-Free tender alerts and suitability checks. Fixed fee, no commission, no win fee.
+Free tender alerts and suitability checks. Fixed fee, no win fee, no cut of what you win.
 
 Find contracts for my business
 
@@ -2388,7 +2726,7 @@ Repeat work is often bought through frameworks, DPSs and dynamic markets. Our fr
 
 ## Accreditations buyers commonly ask for
 
-These are held by your firm, not by Tendderr. Tendderr doesn’t hold, issue or provide any of these licences, registrations or certifications. Each buyer sets its own requirements, so check the tender documents.
+These are held by your firm, not by Tendderr. We don’t issue licences or certifications, and we are not a partner of or accredited by any scheme. For some applications — CHAS or another SSIP scheme, Cyber Essentials, and waste carrier registration — we can prepare the application with you. See Accreditation help. Each buyer sets its own requirements, so check the tender documents.
 
 What buyers commonly require for waste and recycling work
 
@@ -2416,7 +2754,7 @@ Official sources, checked 31 October 2026. General information, not legal advice
 
 ## How Tendderr helps, and what it costs
 
-Free tender alerts and a free suitability check on any tender. Fixed fees for everything else, with no commission: you keep 100% of what you win. No VAT added.
+Free tender alerts and a free suitability check on any tender. Fixed fees for everything else, with no win fee: you keep 100% of what you win. No VAT added.
 
 ### Essential
 
@@ -2436,7 +2774,7 @@ From £995
 
 Multi-lot or complex bids. A social value plan is included.
 
-Every bid pack is a fixed fee agreed before any work starts. We’ll send a fixed quote within 2 working days of receiving your tender documents. No commission and no VAT added.
+Every bid pack is a fixed fee agreed before any work starts. We’ll send a fixed quote within 2 working days of receiving your tender documents. No win fee and no VAT added.
 
 ### Frameworks and dynamic markets
 
@@ -2462,11 +2800,11 @@ Most ask for your waste carrier, broker or dealer registration, and details of a
 
 ### Can Tendderr get us registered or permitted?
 
-No. Registrations, permits and licences come from the Environment Agency, Natural Resources Wales or the Northern Ireland Environment Agency, and are held by your firm. Tendderr doesn’t hold or provide them. We help you find suitable tenders and prepare your bid.
+No. Registrations, permits and licences are issued by the Environment Agency, Natural Resources Wales or the Northern Ireland Environment Agency, and are held by your firm. We don’t issue them. We can walk you through a waste carrier registration application — see Accreditation help (from £95). Site permits and exemptions are not part of that service. We also help you find suitable tenders and prepare your bid.
 
 ### How much does Tendderr charge?
 
-Tender alerts and the suitability check are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395. No commission and no VAT added. We send a fixed quote within 2 working days of receiving your tender documents.
+Tender alerts and the suitability check are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395. No win fee and no VAT added. We send a fixed quote within 2 working days of receiving your tender documents.
 
 ### Do you cover Scotland?
 
@@ -2513,7 +2851,7 @@ Find contracts for my business
 
 URL: https://tendderr.com/sectors/fire-electrical.html
 Title: Fire Safety, Gas and Electrical Compliance Tenders | Tendderr
-Summary: Fire safety, gas, heating and electrical compliance tenders: buyers, lots, Gas Safe, NICEIC, NAPIT and BAFE. Free alerts, fixed fees, no commission.
+Summary: Fire safety, gas, heating and electrical compliance tenders: buyers, lots, Gas Safe, NICEIC, NAPIT and BAFE. Free alerts, fixed fees, no win fee.
 
 Public-sector tenders for
 
@@ -2521,7 +2859,7 @@ Public-sector tenders for
 
 Gas servicing, heating, electrical testing and fire safety maintenance that keeps public buildings and homes compliant.
 
-Free tender alerts and suitability checks. Fixed fee, no commission, no win fee.
+Free tender alerts and suitability checks. Fixed fee, no win fee, no cut of what you win.
 
 Find contracts for my business
 
@@ -2577,7 +2915,7 @@ Repeat work is often bought through frameworks, DPSs and dynamic markets. Our fr
 
 ## Accreditations buyers commonly ask for
 
-These are held by your firm, not by Tendderr. Tendderr doesn’t hold, issue or provide any of these licences, registrations or certifications. Each buyer sets its own requirements, so check the tender documents.
+These are held by your firm, not by Tendderr. We don’t issue licences or certifications, and we are not a partner of or accredited by any scheme. For some applications — CHAS or another SSIP scheme, Cyber Essentials, and waste carrier registration — we can prepare the application with you. See Accreditation help. Each buyer sets its own requirements, so check the tender documents.
 
 What buyers commonly require for fire, gas and electrical compliance work
 
@@ -2600,7 +2938,7 @@ Official sources, checked 31 October 2026. General information, not legal advice
 
 ## How Tendderr helps, and what it costs
 
-Free tender alerts and a free suitability check on any tender. Fixed fees for everything else, with no commission: you keep 100% of what you win. No VAT added.
+Free tender alerts and a free suitability check on any tender. Fixed fees for everything else, with no win fee: you keep 100% of what you win. No VAT added.
 
 ### Essential
 
@@ -2620,7 +2958,7 @@ From £995
 
 Multi-lot or complex bids. A social value plan is included.
 
-Every bid pack is a fixed fee agreed before any work starts. We’ll send a fixed quote within 2 working days of receiving your tender documents. No commission and no VAT added.
+Every bid pack is a fixed fee agreed before any work starts. We’ll send a fixed quote within 2 working days of receiving your tender documents. No win fee and no VAT added.
 
 ### Frameworks and dynamic markets
 
@@ -2646,11 +2984,11 @@ It depends on the lot. Gas work needs Gas Safe registration. Electrical lots oft
 
 ### Can Tendderr provide Gas Safe, NICEIC, NAPIT or BAFE registration?
 
-No. These are held by your firm and your engineers, and come from the scheme or certification body. Tendderr doesn’t hold or provide them. We help you find suitable tenders and prepare your bid.
+No. These are held by your firm and your engineers, and come from the scheme or certification body. We don’t issue them, and they are not part of our Accreditation help service. For health and safety schemes such as CHAS or another SSIP scheme, we can prepare the application with you — see Accreditation help. We also help you find suitable tenders and prepare your bid.
 
 ### How much does Tendderr charge?
 
-Tender alerts and the suitability check are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395. No commission and no VAT added. We send a fixed quote within 2 working days of receiving your tender documents.
+Tender alerts and the suitability check are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395. No win fee and no VAT added. We send a fixed quote within 2 working days of receiving your tender documents.
 
 ### Is general repairs work covered too?
 
@@ -2697,7 +3035,7 @@ Find contracts for my business
 
 URL: https://tendderr.com/sectors/it-support.html
 Title: IT Support and Telecoms Tenders for Small Firms | Tendderr
-Summary: IT support and telecoms tenders from schools, councils and NHS bodies: lots, Cyber Essentials and PPN 014. Free alerts, fixed fees, no commission.
+Summary: IT support and telecoms tenders from schools, councils and NHS bodies: lots, Cyber Essentials and PPN 014. Free alerts, fixed fees, no win fee.
 
 Public-sector tenders for
 
@@ -2705,7 +3043,7 @@ Public-sector tenders for
 
 Managed IT support, networks, Wi-Fi, telephony and connectivity for schools, councils and other public bodies.
 
-Free tender alerts and suitability checks. Fixed fee, no commission, no win fee.
+Free tender alerts and suitability checks. Fixed fee, no win fee, no cut of what you win.
 
 Find contracts for my business
 
@@ -2760,7 +3098,7 @@ Repeat work is often bought through frameworks, DPSs and dynamic markets. Our fr
 
 ## Accreditations buyers commonly ask for
 
-These are held by your firm, not by Tendderr. Tendderr doesn’t hold, issue or provide any of these licences, registrations or certifications. Each buyer sets its own requirements, so check the tender documents.
+These are held by your firm, not by Tendderr. We don’t issue licences or certifications, and we are not a partner of or accredited by any scheme. For some applications — CHAS or another SSIP scheme, Cyber Essentials, and waste carrier registration — we can prepare the application with you. See Accreditation help. Each buyer sets its own requirements, so check the tender documents.
 
 What buyers commonly require for IT support and telecoms work
 
@@ -2779,7 +3117,7 @@ Official sources, checked 31 October 2026. General information, not legal advice
 
 ## How Tendderr helps, and what it costs
 
-Free tender alerts and a free suitability check on any tender. Fixed fees for everything else, with no commission: you keep 100% of what you win. No VAT added.
+Free tender alerts and a free suitability check on any tender. Fixed fees for everything else, with no win fee: you keep 100% of what you win. No VAT added.
 
 ### Essential
 
@@ -2799,7 +3137,7 @@ From £995
 
 Multi-lot or complex bids. A social value plan is included.
 
-Every bid pack is a fixed fee agreed before any work starts. We’ll send a fixed quote within 2 working days of receiving your tender documents. No commission and no VAT added.
+Every bid pack is a fixed fee agreed before any work starts. We’ll send a fixed quote within 2 working days of receiving your tender documents. No win fee and no VAT added.
 
 ### Frameworks and dynamic markets
 
@@ -2825,11 +3163,11 @@ Often. Under PPN 014, central government bodies and NHS bodies must ask for Cybe
 
 ### Can Tendderr provide Cyber Essentials certification?
 
-No. Certification is held by your firm and comes from a Cyber Essentials certification body. Tendderr doesn’t hold, provide or assess it. We help you find suitable tenders and prepare your bid.
+No. Certification is held by your firm and comes from a Cyber Essentials certification body. We don’t issue or award it. We can help you prepare the application (from £195); you book and pay the certification body yourself. See Accreditation help. We also help you find suitable tenders and prepare your bid.
 
 ### How much does Tendderr charge?
 
-Tender alerts and the suitability check are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395. No commission and no VAT added. We send a fixed quote within 2 working days of receiving your tender documents.
+Tender alerts and the suitability check are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395. No win fee and no VAT added. We send a fixed quote within 2 working days of receiving your tender documents.
 
 ### Do you cover Scotland?
 
@@ -2876,7 +3214,7 @@ Find contracts for my business
 
 URL: https://tendderr.com/sectors/facilities-management.html
 Title: Facilities Management Tenders: Hard and Soft FM Contracts | Tendderr
-Summary: Hard and soft FM tenders from NHS trusts, universities, councils and schools. Free tender alerts, fixed-fee bid help, no commission and no win fee.
+Summary: Hard and soft FM tenders from NHS trusts, universities, councils and schools. Free tender alerts, fixed-fee bid help, no win fee and no cut of what you win.
 
 Public-sector tenders for
 
@@ -2884,7 +3222,7 @@ Public-sector tenders for
 
 Hard and soft FM: building services, planned preventive maintenance, caretaking and combined site services.
 
-Free tender alerts and suitability checks. Fixed fee, no commission, no win fee.
+Free tender alerts and suitability checks. Fixed fee, no win fee, no cut of what you win.
 
 Find contracts for my business
 
@@ -2927,7 +3265,7 @@ You register free on the Central Digital Platform (Find a Tender) when you’re 
 
 ### How much does Tendderr charge?
 
-Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No commission: you keep 100% of what you win.
+Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
 
 ## Guides for facilities management contractors
 
@@ -2970,7 +3308,7 @@ Find contracts for my business
 
 URL: https://tendderr.com/sectors/
 Title: Public Sector Tenders by Trade: Sectors We Cover | Tendderr
-Summary: Public-sector tenders for cleaning, grounds, maintenance, construction, trades, pest control, security, waste, compliance, IT and FM firms. Free alerts, no commission.
+Summary: Public-sector tenders for cleaning, grounds, maintenance, construction, trades, pest control, security, waste, compliance, IT and FM firms. Free alerts, no win fee.
 
 Who we work with
 
@@ -2978,7 +3316,7 @@ Who we work with
 
 Small and mid-sized contractors in eleven sectors, across England, Wales and Northern Ireland. Building work is covered under minor construction.
 
-Fixed fee, no commission, no win fee.
+Fixed fee, no win fee, no cut of what you win.
 
 - 
 
@@ -3142,7 +3480,7 @@ Show my next stepsStart again
 - Check what the tender documents ask for: buyers often set minimum cover levels. Gather your current certificates.
 - Have your latest accounts ready. Buyers may check your financial standing as part of the conditions of participation.
 - Write short summaries of recent, similar jobs: what you did, for whom, its size and how it went. Ask your contacts first.
-- Check which accreditations the tender asks for. If you don’t hold them yet, consider a smaller lot or our subcontracting route in the meantime.
+- Check which accreditations the tender asks for. If you don’t hold them yet, we can help you prepare some applications — see Accreditation help — or consider a smaller lot or our subcontracting route in the meantime.
 - Be honest about capacity. A smaller lot, a partner, or subcontracting to a main contractor may suit you better for now.
 - Use our social value checklist, or ask about a social value plan.
 - Work back from the deadline with our tender timeline calculator. If time is tight, say so early.
@@ -3391,7 +3729,7 @@ Public-sector tenders in
 
 Find, and bid for, council, school, NHS and housing association contracts across England.
 
-Free tender alerts. Fixed fee, no commission, no win fee.
+Free tender alerts. Fixed fee, no win fee, no cut of what you win.
 
 ## Where tenders are published
 
@@ -3462,7 +3800,7 @@ You can register free on the Central Digital Platform when you’re ready to bid
 
 ## Send us your tender for a fixed quote
 
-Email the tender documents, or a link to the tender, to hello@tendderr.com. We’ll send a fixed quote within 2 working days of receiving your tender documents. No obligation, no commission and no VAT added.
+Email the tender documents, or a link to the tender, to hello@tendderr.com. We’ll send a fixed quote within 2 working days of receiving your tender documents. No obligation, no win fee and no VAT added.
 
 Email us your tender
 
@@ -3484,7 +3822,7 @@ Public-sector tenders in
 
 Find, and bid for, Welsh council, school, NHS and housing association contracts on Sell2Wales and Find a Tender.
 
-Free tender alerts. Fixed fee, no commission, no win fee.
+Free tender alerts. Fixed fee, no win fee, no cut of what you win.
 
 ## Where tenders are published
 
@@ -3553,7 +3891,7 @@ Devolved Welsh authorities follow the Procurement Act 2023 with some differences
 
 ## Send us your tender for a fixed quote
 
-Email the tender documents, or a link to the tender, to hello@tendderr.com. We’ll send a fixed quote within 2 working days of receiving your tender documents. No obligation, no commission and no VAT added.
+Email the tender documents, or a link to the tender, to hello@tendderr.com. We’ll send a fixed quote within 2 working days of receiving your tender documents. No obligation, no win fee and no VAT added.
 
 Email us your tender
 
@@ -3575,7 +3913,7 @@ Public-sector tenders in
 
 Find, and bid for, Northern Ireland public contracts on eTendersNI and Find a Tender, with cross-border support on Irish eTenders.
 
-Free tender alerts. Fixed fee, no commission, no win fee.
+Free tender alerts. Fixed fee, no win fee, no cut of what you win.
 
 ## Where tenders are published
 
@@ -3651,7 +3989,7 @@ Yes. Northern Ireland firms can get alerts for, and help bidding on, Irish eTend
 
 ## Send us your tender for a fixed quote
 
-Email the tender documents, or a link to the tender, to hello@tendderr.com. We’ll send a fixed quote within 2 working days of receiving your tender documents. No obligation, no commission and no VAT added.
+Email the tender documents, or a link to the tender, to hello@tendderr.com. We’ll send a fixed quote within 2 working days of receiving your tender documents. No obligation, no win fee and no VAT added.
 
 Email us your tender
 
@@ -3673,7 +4011,7 @@ Where we work
 
 We cover England, Wales and Northern Ireland, with cross-border support on Irish eTenders. We don’t currently cover Scotland.
 
-Free tender alerts. Fixed fee, no commission, no win fee.
+Free tender alerts. Fixed fee, no win fee, no cut of what you win.
 
 ## Choose your region
 
@@ -3993,7 +4331,7 @@ The Act doesn’t apply to procurements started before 24 February 2025, or to c
 
 ## Getting on the right ones
 
-Many councils, schools and housing associations buy cleaning, grounds, maintenance and building work through frameworks and dynamic markets. Our free tender alert flags the ones that fit you when they open or reopen. Our framework and DPS applications service prepares the application with you: from £395 for a DPS or dynamic market, and from £795 for a full framework. No commission.
+Many councils, schools and housing associations buy cleaning, grounds, maintenance and building work through frameworks and dynamic markets. Our free tender alert flags the ones that fit you when they open or reopen. Our framework and DPS applications service prepares the application with you: from £395 for a DPS or dynamic market, and from £795 for a full framework. No win fee.
 
 ## Sources
 
@@ -4272,7 +4610,7 @@ Free guides
 
 Plain-English answers for small contractors, checked against GOV.UK and the official portals. Last checked 30 October 2026.
 
-Fixed fee, no commission, no win fee.
+Fixed fee, no win fee, no cut of what you win.
 
 ## All guides
 
@@ -4362,6 +4700,8 @@ You can object to our contact at any time, for free. Reply to any of our emails,
 ## Who we share it with
 
 We do not sell, rent or trade your information. We only share it with service providers who help us run the business, such as our email and file storage providers, and only so they can provide those services to us. We may also disclose information if the law requires it.
+
+If we think a partner (for example an accreditation consultant or insurance broker) could help you, we’ll tell you who they are, whether they pay us a referral fee and how much, and we’ll only share your details with your explicit consent.
 
 ## How long we keep it
 
