@@ -7,7 +7,7 @@ Plain-text copy of https://tendderr.com for AI assistants and search tools. Gene
 
 URL: https://tendderr.com/
 Title: Public Sector Tenders for Small Contractors | Tendderr
-Summary: No win fee: keep 100% of what you win. Free tender alerts, bid packs from £495, frameworks from £795 and DPS from £395. England, Wales and Northern Ireland.
+Summary: No win fee: keep 100% of what you win. Free tender alerts, bid packs from £495, frameworks from £495 and DPS from £295. No VAT added. England, Wales and Northern Ireland.
 
 Public-sector tenders for local contractors
 
@@ -21,7 +21,7 @@ Tendderr is an independent service for small and mid-sized contractors in Englan
 
 - Free suitability check
 
-- Alerts matched by a person
+- Alerts checked before they reach you
 
 - No win fee, no cut of what you win
 
@@ -40,9 +40,9 @@ Three things are free and carry no obligation. Everything else is paid, at a fix
 
 Free
 
-### A personalised tender alert
+### A tender alert checked before it reaches you
 
-Tell us what work you do and where. A person matches public-sector opportunities to your business, and our contract renewal alerts flag contracts nearing expiry, so you can get ready before they’re re-tendered.
+Tell us what work you do and where. Public-sector opportunities are matched to your business and checked before they reach you, and our contract renewal alerts flag contracts nearing expiry, so you can get ready before they’re re-tendered.
 
 Free
 
@@ -66,11 +66,13 @@ No win fee. You keep 100% of what you win.
 
 Fixed fees, published up front and agreed before any work starts. No win fees, no success fees and no VAT added. If we ever introduce you to a partner who pays us a referral fee, we tell you first, and how much it is, and only pass your details on with your explicit consent.
 
-### Free bid pack for the first 20 firms
+### Free bid pack: 15 free places
 
-Until 31 January 2027, we’ll prepare one bid pack free: one per firm, covering one lot, for a contract worth up to about £500,000 excluding VAT, including any extension options. Not works or construction contracts. No obligation to buy anything else. See if you qualify
+We have 15 free places for firms that get in touch by 31 December 2026. We’ll prepare one bid pack free: one per firm, covering one lot, for a contract worth up to about £500,000 excluding VAT, including any extension options. Not works or construction contracts. No obligation to buy anything else. See if you qualify
 
-20 of 20 places left
+15 of 15 places left
+
+A place counts as claimed once we've confirmed eligibility and scope with the firm and they've committed to submit. It does not count at first contact.
 
 Free
 
@@ -78,13 +80,13 @@ Free
 
 Free
 
-Public-sector opportunities that fit your trade and area, matched by a person, with contract renewal alerts. Plus a free first look at any tender you’re weighing up.
+Public-sector opportunities that fit your trade and area, checked before they reach you, with contract renewal alerts. Plus a free first look at any tender you’re weighing up.
 
 What’s included
 
-- Opportunities matched to your trade, size and area by a person
+- Opportunities matched to your trade, size and area, checked before they reach you
 - Contract renewal alerts: contracts nearing expiry, flagged before they’re re-tendered
-- Find a Tender plus Sell2Wales, eTendersNI, YORtender and Irish eTenders
+- Find a Tender plus Sell2Wales, eTendersNI and YORtender
 - A free initial suitability check on any tender
 - No sign-up, no forms, no charge
 
@@ -100,7 +102,7 @@ Fixed fee
 
 ### Framework, DPS and dynamic-market applications
 
-From £395 DPS or dynamic marketFrom £795 full framework
+From £295 DPS or dynamic marketFrom £495 full framework
 
 Get onto the frameworks, dynamic purchasing systems and dynamic markets that councils, schools and housing associations buy through, with a heads-up when the ones that fit you open or reopen.
 
@@ -114,7 +116,7 @@ What’s included
 
 ### Worked example
 
-A commercial cleaning firm wants to join a council’s cleaning dynamic market. We check the conditions of participation with it, list the documents it needs, such as insurance certificates and policies, and prepare the application answers for it to check and submit. Fee: from £395, agreed before we start. A full framework application, with a larger quality section, starts from £795.
+A commercial cleaning firm wants to join a council’s cleaning dynamic market. We check the conditions of participation with it, list the documents it needs, such as insurance certificates and policies, and prepare the application answers for it to check and submit. Fee: from £295, agreed before we start. A full framework application, with a larger quality section, starts from £495.
 
 Illustrative example, not a real client.
 
@@ -126,18 +128,18 @@ Fixed fee
 
 £195
 
-Central Digital Platform registration done with you on a call, six core policies and a one-page capability statement. The fee is credited in full against a paid bid pack ordered within 3 months.
+Central Digital Platform registration done with you by email, six core policies and a one-page capability statement. The fee is credited in full against a paid bid pack ordered within 3 months. The £195 credit applies only when the bid-ready pack is bought on its own, not as part of a bundle.
 
 What’s included
 
-- Central Digital Platform registration, done with you on a call
+- Central Digital Platform registration, done with you by email
 - Six core policies drafted for you to check and adopt
 - A one-page capability statement
-- The £195 credited in full against a paid bid pack ordered within 3 months
+- The £195 credited in full against a paid bid pack ordered within 3 months. The £195 credit applies only when the bid-ready pack is bought on its own, not as part of a bundle
 
 ### Worked example
 
-A cleaning firm that has never bid before. On a call, the owner registers on the Central Digital Platform under their own GOV.UK One Login while we guide each step. We then draft six core policies for the firm to adopt, and a one-page capability statement. Fee: £195. If the firm later orders a paid bid pack within 3 months, the £195 comes off that fee.
+A cleaning firm that has never bid before. By email, we guide the owner through registering on the Central Digital Platform under their own GOV.UK One Login. We then draft six core policies for the firm to adopt, and a one-page capability statement. Fee: £195. If the firm later orders a paid bid pack within 3 months, the £195 comes off that fee. The £195 credit applies only when the bid-ready pack is bought on its own, not as part of a bundle.
 
 Illustrative example, not a real client.
 
@@ -172,7 +174,7 @@ Fixed fee
 
 ### Bid preparation
 
-From £495 EssentialFrom £750 StandardFrom £995 Complete
+£495 EssentialFrom £750 StandardFrom £995 Complete
 
 We prepare your tender submission with you, in three sizes of bid pack. We read the documents first and send a fixed quote within 2 working days of receiving them.
 
@@ -181,13 +183,13 @@ What’s included
 - A fixed quote first, after we’ve read the tender documents
 - Quality answers written to the buyer’s questions and scoring
 - A checklist of every document and form the buyer asks for
-- AI-assisted drafts, checked and prepared by a person
+- AI-assisted drafts, checked before they reach you
 - You check it and submit it from your own account
 - A free lost-bid review if it doesn’t win
 
 ### Worked example
 
-A minor works contractor is going for a single-lot school refurbishment tender with a standard invitation to tender and four quality questions. That fits the Essential bid pack, from £495. We send a fixed quote within 2 working days of receiving the documents, prepare the answers with the firm, and it submits from its own account. If the tender had several lots, it would be a Complete bid pack, from £995.
+A minor works contractor is going for a single-lot school refurbishment tender with a standard invitation to tender and four quality questions. That fits the Essential bid pack, £495. We send a fixed quote within 2 working days of receiving the documents, prepare the answers with the firm, and it submits from its own account. If the tender had several lots, it would be a Complete bid pack, from £995.
 
 Illustrative example, not a real client.
 
@@ -274,7 +276,7 @@ For firms getting ready for their first public-sector bids.
 
 - Bid-ready pack (£195)
 - Social value plan add-on (£145)
-- A free tender alert setup call
+- Free tender alert setup by email
 
 Saves £45 on buying them separately (£340).
 
@@ -301,11 +303,11 @@ Tendderr win fee
 
 £0
 
-With a win-fee model, 5% of a £150,000 contract is £7,500. Tendderr charges a fixed fee agreed before we start, for example an Essential bid pack from £495, and no win fee, so you keep 100% of what you win. Illustrative arithmetic only: win-fee rates vary.
+With a win-fee model, 5% of a £150,000 contract is £7,500. Tendderr charges a fixed fee agreed before we start, for example an Essential bid pack for £495, and no win fee, so you keep 100% of what you win. Illustrative arithmetic only: win-fee rates vary.
 
-Fixed fee, no win fee, no cut of what you win. We never take a cut of any contract you win. All prices are “from” prices: the final fixed fee is agreed with you before any work starts.
+Fixed fee, no win fee, no cut of what you win. We never take a cut of any contract you win. Prices are fixed or “from” prices, as marked: the final fixed fee is agreed with you before any work starts.
 
-Why our prices are fair: we’re a lean team with low overheads, our drafts are AI-assisted and then checked by a person, and we don’t add VAT because we’re not VAT registered. The tender alert and the initial suitability check are always free, and there’s no paid alert tier.
+Why our prices are fair: we’re a lean team with low overheads, our drafts are AI-assisted and then checked before they reach you, and we don’t add VAT because we’re not VAT registered. The tender alert and the initial suitability check are always free, and there’s no paid alert tier.
 
 ### Free review of one bid answer
 
@@ -326,8 +328,8 @@ Three things we do that many bid-writing services don’t.
 Send us any tender and we’ll tell you honestly whether it’s worth your time, before you spend a penny.
 
 - 
-### Alerts matched by a person
-Not just keyword filters. A person checks each opportunity fits your trade, size and area.
+### Alerts checked before they reach you
+Not just keyword filters. Each opportunity is checked against your trade, size and area before it reaches you.
 
 - 
 ### No win fee
@@ -363,7 +365,7 @@ If you decide to proceed, we agree the scope and fixed fee before work begins.
 
 ### How we prepare bids
 
-Our bids are AI-assisted, then reviewed and prepared by a person before anything goes to you. Calls to 0333 339 7931 are answered by a real person; if we miss you, leave a voicemail. Our online chat assistant is automated, and says so.
+Our bids are AI-assisted, then reviewed and checked before anything goes to you. Email is the best way to reach us. If you phone 0333 339 7931, leave a message and we’ll get back to you. Our online chat assistant is automated, and says so.
 
 ## Get ready before the work comes back round
 
@@ -411,7 +413,7 @@ New rule
 
 Since 1 April 2026, a supplier awarded a notifiable contract (worth £30,000 or more including VAT for councils and most other public bodies, or £12,000 or more for central government, including NHS bodies) must register on the government’s Central Digital Platform and give the buyer its unique identifier. Registration is free.
 
-Our bid-ready pack includes doing this with you on a call, signed in under your own GOV.UK One Login.
+Our bid-ready pack includes doing this with you by email, signed in under your own GOV.UK One Login.
 
 Sources: New legislative requirements under the Procurement Act 2023, GOV.UK (https://www.gov.uk/government/publications/procurement-act-2023-short-guides/new-legislative-requirements-under-the-procurement-act-2023-html); How to register and find your unique identifier, GOV.UK (https://www.gov.uk/government/publications/procurement-act-2023-short-guides/how-to-register-your-organisation-and-find-your-unique-identifier-a-guide-for-suppliers-html). Wales already had a similar rule under its own regulations.
 
@@ -515,7 +517,7 @@ Latest update: in 2025, local government's share was 34% (£29.1bn), and 21% of 
 
 ## Who we work with
 
-Owners and directors of small and mid-sized contracting firms, including many who have never bid for public work before.
+Owners and directors of small and mid-sized contracting firms, including those new to public-sector bidding.
 
 ### Sectors
 
@@ -533,7 +535,7 @@ Owners and directors of small and mid-sized contracting firms, including many wh
 
 - Wales (Sell2Wales)
 
-- Northern Ireland (eTendersNI), with cross-border support on Irish eTenders (Republic of Ireland public tenders)
+- Northern Ireland (eTendersNI)
 
 - We don’t currently cover Scotland.
 
@@ -577,7 +579,7 @@ How long frameworks last, when they reopen, how dynamic markets stay open, and w
 The 10% minimum weighting under PPN 002, the PPN 026 model from 2027, and commitments you can keep.
 
 ### Where to find public-sector tenders
-The free official portals: Find a Tender, Sell2Wales, eTendersNI, YORtender and Irish eTenders.
+The free official portals: Find a Tender, Sell2Wales, eTendersNI and YORtender.
 
 All guides
 
@@ -585,7 +587,7 @@ All guides
 
 ### Do I need experience of public contracts?
 
-No. Many of the firms we speak to have never bid for public work. We’ll explain what’s involved in plain terms and help you judge whether an opportunity is realistic for your business.
+No. We’ll explain what’s involved in plain terms and help you judge whether an opportunity is realistic for your business.
 
 ### What does the free suitability check involve?
 
@@ -593,7 +595,7 @@ You send us a specific opportunity. We review what the buyer wants, what they’
 
 ### How are fees set?
 
-Every paid service has a fixed fee, agreed with you before any work starts. Our prices are published as “from” prices: framework applications from £795, DPS or dynamic market applications from £395, and bid packs from £495 (Essential), £750 (Standard) or £995 (Complete). See services and prices. Prices have no VAT added: Tendderr isn’t VAT registered. The tender alert, the initial suitability check and a review of one bid answer are free.
+Every paid service has a fixed fee, agreed with you before any work starts. Prices are fixed or “from” prices, as marked: framework applications from £495, DPS or dynamic market applications from £295, and bid packs at £495 (Essential), from £750 (Standard) or from £995 (Complete). See services and prices. Prices have no VAT added: Tendderr isn’t VAT registered. The tender alert, the initial suitability check and a review of one bid answer are free.
 
 ### How quickly will I get a quote?
 
@@ -605,15 +607,15 @@ No. You keep 100% of what you win; you pay a fixed fee for the work, agreed befo
 
 ### Do you use AI?
 
-Yes. Our bids are AI-assisted, then reviewed and prepared by a person before anything goes to you. Calls to 0333 339 7931 are answered by a real person. Our online chat assistant is automated.
+Yes. Our bids are AI-assisted, then reviewed and checked before anything goes to you. Email is the best way to reach us. If you phone 0333 339 7931, leave a message and we’ll get back to you. Our online chat assistant is automated.
 
 ### What’s the Central Digital Platform, and do I need to register?
 
-It’s the government’s online service (part of Find a Tender) where suppliers register and get a unique identifier. Since 1 April 2026, if you win a notifiable public contract (£30,000 or more including VAT for councils and most public bodies, or £12,000 or more for central government, including NHS bodies), you must register and give the buyer your identifier. Registration is free. See our step-by-step registration guide, or we can do it with you on a call as part of our bid-ready pack.
+It’s the government’s online service (part of Find a Tender) where suppliers register and get a unique identifier. Since 1 April 2026, if you win a notifiable public contract (£30,000 or more including VAT for councils and most public bodies, or £12,000 or more for central government, including NHS bodies), you must register and give the buyer your identifier. Registration is free. See our step-by-step registration guide, or we can do it with you by email as part of our bid-ready pack.
 
 ### Do I have to pay to see public-sector tenders?
 
-No. The government’s own guidance says Find a Tender, the central platform for UK public procurement notices, is free and you shouldn’t have to pay to view opportunities. Our tender alert is free too: we add a person checking each match, other portals such as Sell2Wales and eTendersNI, and contract renewal alerts for contracts nearing expiry. See where to find public-sector tenders.
+No. The government’s own guidance says Find a Tender, the central platform for UK public procurement notices, is free and you shouldn’t have to pay to view opportunities. Our tender alert is free too: each match is checked before it reaches you, and we cover other portals such as Sell2Wales and eTendersNI, and contract renewal alerts for contracts nearing expiry. See where to find public-sector tenders.
 
 ### What changed under the Procurement Act 2023?
 
@@ -627,17 +629,17 @@ We can help you understand why you lost marks and plan a stronger bid next time,
 
 No one honestly can. Buyers make the decision. What we can do is help you pick opportunities that suit you and put forward a clear, complete bid.
 
-### Do you cover Scotland or Ireland?
+### Do you cover Scotland?
 
-We cover England, Wales and Northern Ireland. Northern Ireland firms can also get alerts for, and help bidding on, Republic of Ireland public tenders on eTenders. These follow different rules (for example, tax clearance), and we’ll explain what’s involved. We don’t currently cover Scotland.
+We cover England, Wales and Northern Ireland. We don’t currently cover Scotland.
 
 ### How do I get started?
 
-Email hello@tendderr.com with a line or two about what your business does and where you work, or call 0333 339 7931. We’ll get back to you.
+Email hello@tendderr.com with a line or two about what your business does and where you work. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -645,21 +647,21 @@ Find contracts for my business
 
 URL: https://tendderr.com/services/tender-alerts.html
 Title: Free Public Sector Tender Alerts for Contractors | Tendderr
-Summary: Free public-sector tender alerts matched by a person to your trade and area, with contract renewal alerts and a free suitability check. England, Wales and NI.
+Summary: Free public-sector tender alerts matched to your trade and area, checked before they reach you, with contract renewal alerts and a free suitability check. England, Wales and NI.
 
 Our services
 
 # Free tender alerts and suitability check
 
-Public-sector opportunities that fit your trade, size and area, picked out by a person, and a free first look at any tender you’re unsure about.
+Public-sector opportunities that fit your trade, size and area, checked before they reach you, and a free first look at any tender you’re unsure about.
 
 Free
 
 Fixed fee, no win fee, no cut of what you win.
 
-## A tender alert that a person checks
+## A tender alert checked before it reaches you
 
-Tell us what work you do, how big a contract you can take on and where you work. We search public-sector notices and send you the ones that genuinely fit. A person checks each match, so you’re not wading through keyword results.
+Tell us what work you do, how big a contract you can take on and where you work. We search public-sector notices and send you the ones that genuinely fit. Each match is checked before it reaches you, so you’re not wading through keyword results.
 
 ## Contract renewal alerts
 
@@ -673,9 +675,9 @@ Both are free, and there’s no paid alert tier.
 
 ## What’s included
 
-- Opportunities matched to your trade, size and area by a person
+- Opportunities matched to your trade, size and area, checked before they reach you
 - Contract renewal alerts: contracts nearing expiry, flagged before they’re re-tendered
-- Find a Tender plus Sell2Wales, eTendersNI, YORtender and Irish eTenders
+- Find a Tender plus Sell2Wales, eTendersNI and YORtender
 - A free initial suitability check on any tender
 - No sign-up, no forms, no charge
 
@@ -693,11 +695,11 @@ Yes. The tender alert and the suitability check are both free.
 
 ### Why not just search Find a Tender myself?
 
-You can. It’s free, and we’d encourage it. What we add is a person checking each match against your trade and area, the other portals such as Sell2Wales, eTendersNI and YORtender, and contract renewal alerts for contracts nearing expiry.
+You can. It’s free, and we’d encourage it. What we add is that each match is checked against your trade and area before it reaches you, and we cover the other portals such as Sell2Wales, eTendersNI and YORtender, and contract renewal alerts for contracts nearing expiry.
 
 ### Which areas do you cover?
 
-England, Wales and Northern Ireland, plus Irish eTenders. We don’t cover Scotland.
+England, Wales and Northern Ireland. We don’t cover Scotland.
 
 ## Free guides
 
@@ -717,15 +719,15 @@ See all services and prices
 
 ## Talk to us about it
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do, where you work and what you’re after.
+Email us at hello@tendderr.com. Tell us what you do, where you work and what you’re after. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
 ---
 
 URL: https://tendderr.com/services/framework-dps-applications.html
-Title: Framework and DPS Application Help, from £395 | Tendderr
-Summary: Help getting onto public-sector frameworks, DPSs and dynamic markets: from £395 for a DPS or dynamic market, from £795 for a full framework. No win fee.
+Title: Framework and DPS Application Help, from £295 | Tendderr
+Summary: Help getting onto public-sector frameworks, DPSs and dynamic markets: from £295 for a DPS or dynamic market, from £495 for a full framework. No win fee, no VAT added.
 
 Our services
 
@@ -733,7 +735,7 @@ Our services
 
 Get onto the frameworks, dynamic purchasing systems and dynamic markets that councils, schools and housing associations buy through.
 
-From £395 DPS or dynamic marketFrom £795 full framework
+From £295 DPS or dynamic marketFrom £495 full framework
 
 Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered.
 
@@ -777,8 +779,8 @@ Getting onto a framework, DPS or dynamic market lets you compete for the contrac
 
 ## Prices
 
-DPS or dynamic market applicationFrom £395
-Full framework applicationFrom £795
+DPS or dynamic market applicationFrom £295
+Full framework applicationFrom £495
 
 Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered. The exact fee is agreed before we start.
 
@@ -791,14 +793,14 @@ Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendder
 - Getting your Central Digital Platform details ready to share
 
 ## Worked example
-A commercial cleaning firm wants to join a council’s cleaning dynamic market. We check the conditions of participation with it, list the documents it needs, such as insurance certificates and policies, and prepare the application answers for it to check and submit. Fee: from £395, agreed before we start. A full framework application, with a larger quality section, starts from £795.
+A commercial cleaning firm wants to join a council’s cleaning dynamic market. We check the conditions of participation with it, list the documents it needs, such as insurance certificates and policies, and prepare the application answers for it to check and submit. Fee: from £295, agreed before we start. A full framework application, with a larger quality section, starts from £495.
 Illustrative example, not a real client.
 
 ## Questions about framework applications
 
 ### Do I have to pay the buyer to join a framework?
 
-Not for access. Under the Procurement Act 2023, buyers can’t charge suppliers to be on a framework or dynamic market. Fees can only be charged as a fixed percentage of contracts you’re awarded. Our own fee is fixed: from £395 for a DPS or dynamic market and from £795 for a full framework, with no win fee.
+Not for access. Under the Procurement Act 2023, buyers can’t charge suppliers to be on a framework or dynamic market. Fees can only be charged as a fixed percentage of contracts you’re awarded. Our own fee is fixed: from £295 for a DPS or dynamic market and from £495 for a full framework, with no win fee and no VAT added.
 
 ### When can I apply?
 
@@ -826,7 +828,7 @@ See all services and prices
 
 ## Talk to us about it
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do, where you work and what you’re after.
+Email us at hello@tendderr.com. Tell us what you do, where you work and what you’re after. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -834,7 +836,7 @@ Find contracts for my business
 
 URL: https://tendderr.com/services/bid-ready-pack.html
 Title: Bid-Ready Pack: CDP Registration and Tender Policies, £195 | Tendderr
-Summary: Bid-ready pack, £195: Central Digital Platform registration done with you on a call, six core policies and a one-page capability statement.
+Summary: Bid-ready pack, £195: Central Digital Platform registration done with you by email, six core policies and a one-page capability statement.
 
 Our services
 
@@ -854,7 +856,7 @@ New rule
 
 Since 1 April 2026, a supplier awarded a notifiable contract (worth £30,000 or more including VAT for councils and most other public bodies, or £12,000 or more for central government, including NHS bodies) must register on the government’s Central Digital Platform and give the buyer its unique identifier. Registration is free.
 
-Our bid-ready pack includes doing this with you on a call, signed in under your own GOV.UK One Login.
+Our bid-ready pack includes doing this with you by email, signed in under your own GOV.UK One Login.
 
 Sources: New legislative requirements under the Procurement Act 2023, GOV.UK (https://www.gov.uk/government/publications/procurement-act-2023-short-guides/new-legislative-requirements-under-the-procurement-act-2023-html); How to register and find your unique identifier, GOV.UK (https://www.gov.uk/government/publications/procurement-act-2023-short-guides/how-to-register-your-organisation-and-find-your-unique-identifier-a-guide-for-suppliers-html). Wales already had a similar rule under its own regulations.
 
@@ -862,7 +864,7 @@ Sources: New legislative requirements under the Procurement Act 2023, GOV.UK (ht
 
 ### 1. Central Digital Platform registration
 
-We do this with you on a call. You sign in with your own GOV.UK One Login and we guide you through each step; we never log in for you. At the end you’ll have your unique identifier ready to give to buyers.
+We go through this with you by email. You sign in with your own GOV.UK One Login and we guide you through each step; we never log in for you. At the end you’ll have your unique identifier ready to give to buyers.
 
 ### 2. Six core policies
 
@@ -874,11 +876,11 @@ A clear summary of what your firm does, where and for whom, that you can attach 
 
 ## Credited against a paid bid pack within 3 months
 
-If you then order a paid bid pack within 3 months, we&rsquo;ll take the full £195 off it.
+If you then order a paid bid pack within 3 months, we&rsquo;ll take the full £195 off it. The £195 credit applies only when the bid-ready pack is bought on its own, not as part of a bundle.
 
 ## Or take the ‘Tender Ready’ starter bundle
 
-The bid-ready pack, a social value plan add-on and a free tender alert setup call, for £295. That saves £45 on buying them separately. See bundles.
+The bid-ready pack, a social value plan add-on and free tender alert setup by email, for £295. That saves £45 on buying them separately. See bundles.
 
 ## Price
 
@@ -888,24 +890,24 @@ Credited in full against a paid bid pack ordered within 3 months. Fixed fee, no 
 
 ## What’s included
 
-- Central Digital Platform registration, done with you on a call
+- Central Digital Platform registration, done with you by email
 - Six core policies drafted for you to check and adopt
 - A one-page capability statement
-- The £195 credited in full against a paid bid pack ordered within 3 months
+- The £195 credited in full against a paid bid pack ordered within 3 months. The £195 credit applies only when the bid-ready pack is bought on its own, not as part of a bundle
 
 ## Worked example
-A cleaning firm that has never bid before. On a call, the owner registers on the Central Digital Platform under their own GOV.UK One Login while we guide each step. We then draft six core policies for the firm to adopt, and a one-page capability statement. Fee: £195. If the firm later orders a paid bid pack within 3 months, the £195 comes off that fee.
+A cleaning firm that has never bid before. By email, we guide the owner through registering on the Central Digital Platform under their own GOV.UK One Login. We then draft six core policies for the firm to adopt, and a one-page capability statement. Fee: £195. If the firm later orders a paid bid pack within 3 months, the £195 comes off that fee. The £195 credit applies only when the bid-ready pack is bought on its own, not as part of a bundle.
 Illustrative example, not a real client.
 
 ## Questions about the bid-ready pack
 
 ### Is Central Digital Platform registration free?
 
-Yes. The platform is free for everyone. Our £195 covers doing it with you on a call, plus six core policies and a one-page capability statement. The fee is credited in full against a paid bid pack ordered within 3 months.
+Yes. The platform is free for everyone. Our £195 covers doing it with you by email, plus six core policies and a one-page capability statement. The fee is credited in full against a paid bid pack ordered within 3 months. The £195 credit applies only when the bid-ready pack is bought on its own, not as part of a bundle.
 
 ### Do you log in to my account?
 
-No. You sign in to your own GOV.UK One Login and account yourself. We guide you through it on the call.
+No. You sign in to your own GOV.UK One Login and account yourself. We guide you through it by email.
 
 ### I don’t have a Companies House number. Can I still register?
 
@@ -929,25 +931,27 @@ See all services and prices
 
 ## Talk to us about it
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do, where you work and what you’re after.
+Email us at hello@tendderr.com. Tell us what you do, where you work and what you’re after. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
 ---
 
 URL: https://tendderr.com/services/free-bid-pack.html
-Title: Free Bid Pack for the First 20 Firms, until 31 Jan 2027 | Tendderr
-Summary: A free bid pack for the first 20 firms, until 31 January 2027: one pack per firm, covering one lot. Whole contract value up to about £500,000 excluding VAT, including extensions. Not works or construction contracts. No obligation.
+Title: Free Bid Pack: 15 Free Places, Get in Touch by 31 Dec 2026 | Tendderr
+Summary: 15 free places for firms that get in touch by 31 December 2026: one free bid pack per firm, covering one lot. Whole contract value up to about £500,000 excluding VAT, including extensions. Not works or construction contracts. No obligation.
 
 Limited offer
 
-# A free bid pack for the first 20 firms
+# A free bid pack: 15 places for firms that get in touch by 31 December 2026
 
 We’ll prepare one bid pack with you, free, for a tender you want to go for. No obligation to buy anything else.
 
-Open until 31 January 2027, or until 20 firms have taken it up
+15 free places, for firms that get in touch by 31 December 2026
 
-20 of 20 places left
+15 of 15 places left
+
+A place counts as claimed once we've confirmed eligibility and scope with the firm and they've committed to submit. It does not count at first contact.
 
 England, Wales and Northern Ireland. No VAT to add: it’s free, and Tendderr isn’t VAT registered anyway.
 
@@ -967,7 +971,7 @@ A quick check before you send anything over.
 
 - Public-sector buyers in England, Wales and Northern Ireland
 
-- The first 20 firms to take it up, until 31 January 2027
+- One of the 15 free places, for firms that get in touch by 31 December 2026
 
 ### Not covered
 
@@ -1015,9 +1019,13 @@ It means the whole contract value, excluding VAT, including any extension option
 
 No. One free pack per firm, covering one lot. Any further lots or tenders are at our usual prices.
 
-### What if the 20 places have gone?
+### What if all 15 places have gone, or I get in touch after 31 December 2026?
 
 We’ll tell you before any work starts. You can still have a fixed quote at our usual prices, with no obligation.
+
+### When does a place count as claimed?
+
+A place counts as claimed once we've confirmed eligibility and scope with the firm and they've committed to submit. It does not count at first contact.
 
 ### Do you pass my details to anyone?
 
@@ -1025,7 +1033,7 @@ Only with your explicit consent. If we ever introduce you to a partner who pays 
 
 ### Can I add the bid-ready pack?
 
-You can add our £195 bid-ready pack (Central Digital Platform registration, core policies and a capability statement) alongside your free bid pack. If you then order a paid bid pack within 3 months, we’ll take the full £195 off it.
+You can add our £195 bid-ready pack (Central Digital Platform registration, core policies and a capability statement) alongside your free bid pack. If you then order a paid bid pack within 3 months, we’ll take the full £195 off it. The £195 credit applies only when the bid-ready pack is bought on its own, not as part of a bundle.
 
 ## Related services
 
@@ -1041,7 +1049,7 @@ See all services and prices
 
 ## Send us your tender
 
-Email the tender to hello@tendderr.com or call 0333 339 7931. Calls are answered by a real person.
+Email the tender to hello@tendderr.com. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 ---
 
@@ -1061,7 +1069,7 @@ Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendder
 
 ## What we can help with
 
-All prices are “from” prices. We confirm the exact fixed fee, and send a quote, within 2 working days of receiving your details.
+Prices are fixed or “from” prices, as marked. We confirm the exact fixed fee, and send a quote, within 2 working days of receiving your details.
 
 ### CHAS or another SSIP scheme
 
@@ -1139,7 +1147,7 @@ Email hello@tendderr.com with the scheme you’re applying for and roughly how m
 
 We are not a CHAS affiliate or partner, and we are not accredited by CHAS or any other scheme. The scheme or certification body makes the decision. What we can do is help you put in a complete, correct application.
 
-Calls to 0333 339 7931 are answered by a real person.
+Email is the best way to reach us. If you phone 0333 339 7931, leave a message and we’ll get back to you.
 
 ## Prices
 
@@ -1149,7 +1157,7 @@ Calls to 0333 339 7931 are answered by a real person.
 
 - 5–14 staff
 
-  From £395
+  From £295
 
 - 15 or more staff
 
@@ -1207,13 +1215,13 @@ See all services and prices
 
 ## Talk to us about it
 
-Email us at hello@tendderr.com or call 0333 339 7931. Calls are answered by a real person.
+Email us at hello@tendderr.com. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 ---
 
 URL: https://tendderr.com/services/bid-preparation.html
 Title: Bid Writing for Public Sector Tenders, Fixed Fee | Tendderr
-Summary: Fixed-fee bid writing for public-sector tenders: Essential from £495, Standard from £750, Complete from £995. Fixed quote within 2 working days. No win fee.
+Summary: Fixed-fee bid writing for public-sector tenders: Essential £495, Standard from £750, Complete from £995. Fixed quote within 2 working days. No win fee, no VAT added.
 
 Our services
 
@@ -1221,7 +1229,7 @@ Our services
 
 If a tender is worth going for, we’ll prepare your submission with you for a fixed fee agreed before any work starts. No win fee: you keep 100% of what you win.
 
-From £495 EssentialFrom £750 StandardFrom £995 Complete
+£495 EssentialFrom £750 StandardFrom £995 Complete
 
 Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendderr isn’t VAT registered.
 
@@ -1231,7 +1239,7 @@ Pick the size that fits the tender. We confirm which applies, and the exact fixe
 
 ### Essential
 
-From £495
+£495
 
 Single lot, standard invitation to tender (ITT), up to about five quality questions.
 
@@ -1275,13 +1283,13 @@ It goes in under your name, from your own account on the buyer’s portal.
 
 ## Honest about how we work
 
-Our bids are AI-assisted, then reviewed and prepared by a person before anything goes to you. Calls to 0333 339 7931 are answered by a real person.
+Our bids are AI-assisted, then reviewed and checked before anything goes to you. Email is the best way to reach us. If you phone 0333 339 7931, leave a message and we’ll get back to you.
 
 No one can honestly guarantee a win; buyers make the decision. What we can do is help you put forward a clear, complete bid.
 
 ## Prices
 
-Essential bid packFrom £495
+Essential bid pack£495
 Standard bid packFrom £750
 Complete bid packFrom £995
 
@@ -1292,7 +1300,7 @@ Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendder
 - A fixed quote first, after we’ve read the tender documents
 - Quality answers written to the buyer’s questions and scoring
 - A checklist of every document and form the buyer asks for
-- AI-assisted drafts, checked and prepared by a person
+- AI-assisted drafts, checked before they reach you
 - You check it and submit it from your own account
 - A free lost-bid review if it doesn’t win
 
@@ -1303,14 +1311,14 @@ Fixed fee, no win fee, no cut of what you win. Prices have no VAT added: Tendder
 - Lost-bid review: free for our bid clients
 
 ## Worked example
-A minor works contractor is going for a single-lot school refurbishment tender with a standard invitation to tender and four quality questions. That fits the Essential bid pack, from £495. We send a fixed quote within 2 working days of receiving the documents, prepare the answers with the firm, and it submits from its own account. If the tender had several lots, it would be a Complete bid pack, from £995.
+A minor works contractor is going for a single-lot school refurbishment tender with a standard invitation to tender and four quality questions. That fits the Essential bid pack, £495. We send a fixed quote within 2 working days of receiving the documents, prepare the answers with the firm, and it submits from its own account. If the tender had several lots, it would be a Complete bid pack, from £995.
 Illustrative example, not a real client.
 
 ## Questions about bid preparation
 
 ### How much does a bid pack cost?
 
-Essential from £495 (single lot, standard ITT, up to about five quality questions), Standard from £750 (a larger quality section, or a PSQ plus an ITT) and Complete from £995 (multi-lot or complex bids, social value plan included). The exact fixed fee is agreed before any work starts. No win fee and no VAT added.
+Essential £495 (single lot, standard ITT, up to about five quality questions), Standard from £750 (a larger quality section, or a PSQ plus an ITT) and Complete from £995 (multi-lot or complex bids, social value plan included). The exact fixed fee is agreed before any work starts. No win fee and no VAT added.
 
 ### How quickly will I get a quote?
 
@@ -1342,7 +1350,7 @@ See all services and prices
 
 ## Talk to us about it
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do, where you work and what you’re after.
+Email us at hello@tendderr.com. Tell us what you do, where you work and what you’re after. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -1426,7 +1434,7 @@ See all services and prices
 
 ## Talk to us about it
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do, where you work and what you’re after.
+Email us at hello@tendderr.com. Tell us what you do, where you work and what you’re after. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -1506,7 +1514,7 @@ See all services and prices
 
 ## Talk to us about it
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do, where you work and what you’re after.
+Email us at hello@tendderr.com. Tell us what you do, where you work and what you’re after. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -1588,7 +1596,7 @@ See all services and prices
 
 ## Talk to us about it
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do, where you work and what you’re after.
+Email us at hello@tendderr.com. Tell us what you do, where you work and what you’re after. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -1596,7 +1604,7 @@ Find contracts for my business
 
 URL: https://tendderr.com/services/
 Title: Tender Writing and Bid Support Prices | Tendderr
-Summary: No win fee: keep 100% of what you win. Free tender alerts, bid packs from £495, DPS from £395, frameworks from £795, bundles from £295. No VAT added.
+Summary: No win fee: keep 100% of what you win. Free tender alerts, bid packs from £495, DPS from £295, frameworks from £495, bundles from £295. No VAT added.
 
 Services and prices
 
@@ -1614,11 +1622,13 @@ No win fee. You keep 100% of what you win.
 
 Fixed fees, published up front and agreed before any work starts. No win fees, no success fees and no VAT added. If we ever introduce you to a partner who pays us a referral fee, we tell you first, and how much it is, and only pass your details on with your explicit consent.
 
-### Free bid pack for the first 20 firms
+### Free bid pack: 15 free places
 
-Until 31 January 2027, we’ll prepare one bid pack free: one per firm, covering one lot, for a contract worth up to about £500,000 excluding VAT, including any extension options. Not works or construction contracts. No obligation to buy anything else. See if you qualify
+We have 15 free places for firms that get in touch by 31 December 2026. We’ll prepare one bid pack free: one per firm, covering one lot, for a contract worth up to about £500,000 excluding VAT, including any extension options. Not works or construction contracts. No obligation to buy anything else. See if you qualify
 
-20 of 20 places left
+15 of 15 places left
+
+A place counts as claimed once we've confirmed eligibility and scope with the firm and they've committed to submit. It does not count at first contact.
 
 Free
 
@@ -1626,13 +1636,13 @@ Free
 
 Free
 
-Public-sector opportunities that fit your trade and area, matched by a person, with contract renewal alerts. Plus a free first look at any tender you’re weighing up.
+Public-sector opportunities that fit your trade and area, checked before they reach you, with contract renewal alerts. Plus a free first look at any tender you’re weighing up.
 
 What’s included
 
-- Opportunities matched to your trade, size and area by a person
+- Opportunities matched to your trade, size and area, checked before they reach you
 - Contract renewal alerts: contracts nearing expiry, flagged before they’re re-tendered
-- Find a Tender plus Sell2Wales, eTendersNI, YORtender and Irish eTenders
+- Find a Tender plus Sell2Wales, eTendersNI and YORtender
 - A free initial suitability check on any tender
 - No sign-up, no forms, no charge
 
@@ -1648,7 +1658,7 @@ Fixed fee
 
 ### Framework, DPS and dynamic-market applications
 
-From £395 DPS or dynamic marketFrom £795 full framework
+From £295 DPS or dynamic marketFrom £495 full framework
 
 Get onto the frameworks, dynamic purchasing systems and dynamic markets that councils, schools and housing associations buy through, with a heads-up when the ones that fit you open or reopen.
 
@@ -1662,7 +1672,7 @@ What’s included
 
 ### Worked example
 
-A commercial cleaning firm wants to join a council’s cleaning dynamic market. We check the conditions of participation with it, list the documents it needs, such as insurance certificates and policies, and prepare the application answers for it to check and submit. Fee: from £395, agreed before we start. A full framework application, with a larger quality section, starts from £795.
+A commercial cleaning firm wants to join a council’s cleaning dynamic market. We check the conditions of participation with it, list the documents it needs, such as insurance certificates and policies, and prepare the application answers for it to check and submit. Fee: from £295, agreed before we start. A full framework application, with a larger quality section, starts from £495.
 
 Illustrative example, not a real client.
 
@@ -1674,18 +1684,18 @@ Fixed fee
 
 £195
 
-Central Digital Platform registration done with you on a call, six core policies and a one-page capability statement. The fee is credited in full against a paid bid pack ordered within 3 months.
+Central Digital Platform registration done with you by email, six core policies and a one-page capability statement. The fee is credited in full against a paid bid pack ordered within 3 months. The £195 credit applies only when the bid-ready pack is bought on its own, not as part of a bundle.
 
 What’s included
 
-- Central Digital Platform registration, done with you on a call
+- Central Digital Platform registration, done with you by email
 - Six core policies drafted for you to check and adopt
 - A one-page capability statement
-- The £195 credited in full against a paid bid pack ordered within 3 months
+- The £195 credited in full against a paid bid pack ordered within 3 months. The £195 credit applies only when the bid-ready pack is bought on its own, not as part of a bundle
 
 ### Worked example
 
-A cleaning firm that has never bid before. On a call, the owner registers on the Central Digital Platform under their own GOV.UK One Login while we guide each step. We then draft six core policies for the firm to adopt, and a one-page capability statement. Fee: £195. If the firm later orders a paid bid pack within 3 months, the £195 comes off that fee.
+A cleaning firm that has never bid before. By email, we guide the owner through registering on the Central Digital Platform under their own GOV.UK One Login. We then draft six core policies for the firm to adopt, and a one-page capability statement. Fee: £195. If the firm later orders a paid bid pack within 3 months, the £195 comes off that fee. The £195 credit applies only when the bid-ready pack is bought on its own, not as part of a bundle.
 
 Illustrative example, not a real client.
 
@@ -1720,7 +1730,7 @@ Fixed fee
 
 ### Bid preparation
 
-From £495 EssentialFrom £750 StandardFrom £995 Complete
+£495 EssentialFrom £750 StandardFrom £995 Complete
 
 We prepare your tender submission with you, in three sizes of bid pack. We read the documents first and send a fixed quote within 2 working days of receiving them.
 
@@ -1729,13 +1739,13 @@ What’s included
 - A fixed quote first, after we’ve read the tender documents
 - Quality answers written to the buyer’s questions and scoring
 - A checklist of every document and form the buyer asks for
-- AI-assisted drafts, checked and prepared by a person
+- AI-assisted drafts, checked before they reach you
 - You check it and submit it from your own account
 - A free lost-bid review if it doesn’t win
 
 ### Worked example
 
-A minor works contractor is going for a single-lot school refurbishment tender with a standard invitation to tender and four quality questions. That fits the Essential bid pack, from £495. We send a fixed quote within 2 working days of receiving the documents, prepare the answers with the firm, and it submits from its own account. If the tender had several lots, it would be a Complete bid pack, from £995.
+A minor works contractor is going for a single-lot school refurbishment tender with a standard invitation to tender and four quality questions. That fits the Essential bid pack, £495. We send a fixed quote within 2 working days of receiving the documents, prepare the answers with the firm, and it submits from its own account. If the tender had several lots, it would be a Complete bid pack, from £995.
 
 Illustrative example, not a real client.
 
@@ -1822,7 +1832,7 @@ For firms getting ready for their first public-sector bids.
 
 - Bid-ready pack (£195)
 - Social value plan add-on (£145)
-- A free tender alert setup call
+- Free tender alert setup by email
 
 Saves £45 on buying them separately (£340).
 
@@ -1849,17 +1859,17 @@ Tendderr win fee
 
 £0
 
-With a win-fee model, 5% of a £150,000 contract is £7,500. Tendderr charges a fixed fee agreed before we start, for example an Essential bid pack from £495, and no win fee, so you keep 100% of what you win. Illustrative arithmetic only: win-fee rates vary.
+With a win-fee model, 5% of a £150,000 contract is £7,500. Tendderr charges a fixed fee agreed before we start, for example an Essential bid pack for £495, and no win fee, so you keep 100% of what you win. Illustrative arithmetic only: win-fee rates vary.
 
-Fixed fee, no win fee, no cut of what you win. We never take a cut of any contract you win. All prices are “from” prices: the final fixed fee is agreed with you before any work starts.
+Fixed fee, no win fee, no cut of what you win. We never take a cut of any contract you win. Prices are fixed or “from” prices, as marked: the final fixed fee is agreed with you before any work starts.
 
-Why our prices are fair: we’re a lean team with low overheads, our drafts are AI-assisted and then checked by a person, and we don’t add VAT because we’re not VAT registered. The tender alert and the initial suitability check are always free, and there’s no paid alert tier.
+Why our prices are fair: we’re a lean team with low overheads, our drafts are AI-assisted and then checked before they reach you, and we don’t add VAT because we’re not VAT registered. The tender alert and the initial suitability check are always free, and there’s no paid alert tier.
 
 ## Bid packs in three sizes
 
 ### Essential
 
-From £495
+£495
 
 Single lot, standard invitation to tender (ITT), up to about five quality questions.
 
@@ -1911,7 +1921,7 @@ All free tools
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -1970,7 +1980,7 @@ You register free on the Central Digital Platform (Find a Tender) when you’re 
 
 ### How much does Tendderr charge?
 
-Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
+Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are £495 (Essential), from £750 (Standard) or from £995 (Complete); framework applications from £495; DPS or dynamic market applications from £295; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
 
 ## Guides for commercial cleaning contractors
 
@@ -2005,7 +2015,7 @@ See all services and prices
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -2063,7 +2073,7 @@ You register free on the Central Digital Platform (Find a Tender) when you’re 
 
 ### How much does Tendderr charge?
 
-Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
+Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are £495 (Essential), from £750 (Standard) or from £995 (Complete); framework applications from £495; DPS or dynamic market applications from £295; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
 
 ## Guides for grounds maintenance and landscaping contractors
 
@@ -2098,7 +2108,7 @@ See all services and prices
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -2156,7 +2166,7 @@ You register free on the Central Digital Platform (Find a Tender) when you’re 
 
 ### How much does Tendderr charge?
 
-Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
+Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are £495 (Essential), from £750 (Standard) or from £995 (Complete); framework applications from £495; DPS or dynamic market applications from £295; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
 
 ## Guides for property maintenance contractors
 
@@ -2191,7 +2201,7 @@ See all services and prices
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -2249,7 +2259,7 @@ You register free on the Central Digital Platform (Find a Tender) when you’re 
 
 ### How much does Tendderr charge?
 
-Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
+Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are £495 (Essential), from £750 (Standard) or from £995 (Complete); framework applications from £495; DPS or dynamic market applications from £295; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
 
 ## Guides for minor construction and refurbishment contractors
 
@@ -2284,7 +2294,7 @@ See all services and prices
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -2342,7 +2352,7 @@ You register free on the Central Digital Platform (Find a Tender) when you’re 
 
 ### How much does Tendderr charge?
 
-Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
+Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are £495 (Essential), from £750 (Standard) or from £995 (Complete); framework applications from £495; DPS or dynamic market applications from £295; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
 
 ## Guides for trades and repairs contractors
 
@@ -2377,7 +2387,7 @@ See all services and prices
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -2435,7 +2445,7 @@ You register free on the Central Digital Platform (Find a Tender) when you’re 
 
 ### How much does Tendderr charge?
 
-Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
+Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are £495 (Essential), from £750 (Standard) or from £995 (Complete); framework applications from £495; DPS or dynamic market applications from £295; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
 
 ## Guides for pest control contractors
 
@@ -2470,7 +2480,7 @@ See all services and prices
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -2569,7 +2579,7 @@ Free tender alerts and a free suitability check on any tender. Fixed fees for ev
 
 ### Essential
 
-From £495
+£495
 
 Single lot, standard invitation to tender (ITT), up to about five quality questions.
 
@@ -2589,11 +2599,11 @@ Every bid pack is a fixed fee agreed before any work starts. We’ll send a fixe
 
 ### Frameworks and dynamic markets
 
-Full framework applications from £795. DPS or dynamic market applications from £395. What’s included
+Full framework applications from £495. DPS or dynamic market applications from £295. What’s included
 
 ### Free to start
 
-Tender alerts matched by a person to your trade and area, and a suitability check on any tender. About the free alert
+Tender alerts matched to your trade and area, checked before they reach you, and a suitability check on any tender. About the free alert
 
 ### Worked example
 A small security firm with SIA-licensed guards and ACS approval for guarding finds a council tender with two lots: static guarding at two depots, and mobile patrols with key holding. It bids for both lots. Because it’s a multi-lot bid, it fits the Complete bid pack, from £995, and we send a fixed quote within 2 working days of receiving the documents. The firm checks the answers and submits from its own account.
@@ -2615,7 +2625,7 @@ No. Licences, ACS approval and NSI or SSAIB certification are held by your firm 
 
 ### How much does Tendderr charge?
 
-Tender alerts and the suitability check are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395. No win fee and no VAT added. We send a fixed quote within 2 working days of receiving your tender documents.
+Tender alerts and the suitability check are free. Bid packs are £495 (Essential), from £750 (Standard) or from £995 (Complete); framework applications from £495; DPS or dynamic market applications from £295. No win fee and no VAT added. We send a fixed quote within 2 working days of receiving your tender documents.
 
 ### Do you cover Scotland?
 
@@ -2654,7 +2664,7 @@ See all services and prices
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -2758,7 +2768,7 @@ Free tender alerts and a free suitability check on any tender. Fixed fees for ev
 
 ### Essential
 
-From £495
+£495
 
 Single lot, standard invitation to tender (ITT), up to about five quality questions.
 
@@ -2778,14 +2788,14 @@ Every bid pack is a fixed fee agreed before any work starts. We’ll send a fixe
 
 ### Frameworks and dynamic markets
 
-Full framework applications from £795. DPS or dynamic market applications from £395. What’s included
+Full framework applications from £495. DPS or dynamic market applications from £295. What’s included
 
 ### Free to start
 
-Tender alerts matched by a person to your trade and area, and a suitability check on any tender. About the free alert
+Tender alerts matched to your trade and area, checked before they reach you, and a suitability check on any tender. About the free alert
 
 ### Worked example
-A recycling firm with an upper-tier waste carrier registration wants to join a council’s dynamic market for school and civic building waste collections. We check the conditions of participation with it, list the documents it needs, such as its registration details and insurance certificates, and prepare the application answers for it to check and submit. Fee: from £395, agreed before we start.
+A recycling firm with an upper-tier waste carrier registration wants to join a council’s dynamic market for school and civic building waste collections. We check the conditions of participation with it, list the documents it needs, such as its registration details and insurance certificates, and prepare the application answers for it to check and submit. Fee: from £295, agreed before we start.
 Illustrative example, not a real client.
 
 ## Waste and recycling tenders: common questions
@@ -2804,7 +2814,7 @@ No. Registrations, permits and licences are issued by the Environment Agency, Na
 
 ### How much does Tendderr charge?
 
-Tender alerts and the suitability check are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395. No win fee and no VAT added. We send a fixed quote within 2 working days of receiving your tender documents.
+Tender alerts and the suitability check are free. Bid packs are £495 (Essential), from £750 (Standard) or from £995 (Complete); framework applications from £495; DPS or dynamic market applications from £295. No win fee and no VAT added. We send a fixed quote within 2 working days of receiving your tender documents.
 
 ### Do you cover Scotland?
 
@@ -2843,7 +2853,7 @@ See all services and prices
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -2942,7 +2952,7 @@ Free tender alerts and a free suitability check on any tender. Fixed fees for ev
 
 ### Essential
 
-From £495
+£495
 
 Single lot, standard invitation to tender (ITT), up to about five quality questions.
 
@@ -2962,14 +2972,14 @@ Every bid pack is a fixed fee agreed before any work starts. We’ll send a fixe
 
 ### Frameworks and dynamic markets
 
-Full framework applications from £795. DPS or dynamic market applications from £395. What’s included
+Full framework applications from £495. DPS or dynamic market applications from £295. What’s included
 
 ### Free to start
 
-Tender alerts matched by a person to your trade and area, and a suitability check on any tender. About the free alert
+Tender alerts matched to your trade and area, checked before they reach you, and a suitability check on any tender. About the free alert
 
 ### Worked example
-A heating firm whose engineers are Gas Safe registered finds a housing association tender for gas servicing and repairs to its homes in one area. It’s a single lot with a standard invitation to tender and four quality questions, so it fits the Essential bid pack, from £495. We send a fixed quote within 2 working days of receiving the documents, prepare the answers with the firm, and it submits from its own account.
+A heating firm whose engineers are Gas Safe registered finds a housing association tender for gas servicing and repairs to its homes in one area. It’s a single lot with a standard invitation to tender and four quality questions, so it fits the Essential bid pack, £495. We send a fixed quote within 2 working days of receiving the documents, prepare the answers with the firm, and it submits from its own account.
 Illustrative example, not a real client.
 
 ## Fire, gas and electrical compliance tenders: common questions
@@ -2988,7 +2998,7 @@ No. These are held by your firm and your engineers, and come from the scheme or 
 
 ### How much does Tendderr charge?
 
-Tender alerts and the suitability check are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395. No win fee and no VAT added. We send a fixed quote within 2 working days of receiving your tender documents.
+Tender alerts and the suitability check are free. Bid packs are £495 (Essential), from £750 (Standard) or from £995 (Complete); framework applications from £495; DPS or dynamic market applications from £295. No win fee and no VAT added. We send a fixed quote within 2 working days of receiving your tender documents.
 
 ### Is general repairs work covered too?
 
@@ -3027,7 +3037,7 @@ See all services and prices
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -3121,7 +3131,7 @@ Free tender alerts and a free suitability check on any tender. Fixed fees for ev
 
 ### Essential
 
-From £495
+£495
 
 Single lot, standard invitation to tender (ITT), up to about five quality questions.
 
@@ -3141,11 +3151,11 @@ Every bid pack is a fixed fee agreed before any work starts. We’ll send a fixe
 
 ### Frameworks and dynamic markets
 
-Full framework applications from £795. DPS or dynamic market applications from £395. What’s included
+Full framework applications from £495. DPS or dynamic market applications from £295. What’s included
 
 ### Free to start
 
-Tender alerts matched by a person to your trade and area, and a suitability check on any tender. About the free alert
+Tender alerts matched to your trade and area, checked before they reach you, and a suitability check on any tender. About the free alert
 
 ### Worked example
 An IT support company with Cyber Essentials Plus wants to bid for a multi-academy trust’s managed IT support tender. It has a procurement-specific questionnaire as well as an invitation to tender, so it fits the Standard bid pack, from £750. We send a fixed quote within 2 working days of receiving the documents, prepare the answers with the company, and it submits from its own account.
@@ -3167,7 +3177,7 @@ No. Certification is held by your firm and comes from a Cyber Essentials certifi
 
 ### How much does Tendderr charge?
 
-Tender alerts and the suitability check are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395. No win fee and no VAT added. We send a fixed quote within 2 working days of receiving your tender documents.
+Tender alerts and the suitability check are free. Bid packs are £495 (Essential), from £750 (Standard) or from £995 (Complete); framework applications from £495; DPS or dynamic market applications from £295. No win fee and no VAT added. We send a fixed quote within 2 working days of receiving your tender documents.
 
 ### Do you cover Scotland?
 
@@ -3206,7 +3216,7 @@ See all services and prices
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -3265,7 +3275,7 @@ You register free on the Central Digital Platform (Find a Tender) when you’re 
 
 ### How much does Tendderr charge?
 
-Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are from £495 (Essential), £750 (Standard) or £995 (Complete); framework applications from £795; DPS or dynamic market applications from £395; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
+Tender alerts, the suitability check and a review of one bid answer are free. Bid packs are £495 (Essential), from £750 (Standard) or from £995 (Complete); framework applications from £495; DPS or dynamic market applications from £295; the bid-ready pack is £195. No win fee: you keep 100% of what you win.
 
 ## Guides for facilities management contractors
 
@@ -3300,7 +3310,7 @@ See all services and prices
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -3377,7 +3387,7 @@ Facilities managementHard and soft FM: building services, planned preventive mai
 
 - Wales (Sell2Wales)
 
-- Northern Ireland (eTendersNI), with cross-border support on Irish eTenders (Republic of Ireland public tenders)
+- Northern Ireland (eTendersNI)
 
 - We don’t currently cover Scotland.
 
@@ -3385,7 +3395,7 @@ Photos are stock images, for illustration.
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -3473,7 +3483,7 @@ Show my next stepsStart again
 
 ## Your next steps
 
-- Register free on Find a Tender. See our registration guide, or we can do it with you on a call in the bid-ready pack.
+- Register free on Find a Tender. See our registration guide, or we can do it with you by email in the bid-ready pack.
 - Complete your core supplier information on the Central Digital Platform and keep it up to date. Buyers ask you to share it.
 - Register on the portals for your area and pick the categories that match your trade. See where to find tenders, or ask for our free tender alert.
 - Write policies that reflect how your firm actually works. Our bid-ready pack includes six core policies for you to adopt.
@@ -3510,7 +3520,7 @@ No. This tool runs entirely in your browser. Nothing you enter is sent to us or 
 
 ### What if I’m not ready yet?
 
-That’s common. Start with the basics: platform registration, policies and certificates. Our bid-ready pack (£195) covers registration, six core policies and a capability statement, and the fee comes off a later bid pack.
+That’s common. Start with the basics: platform registration, policies and certificates. Our bid-ready pack (£195) covers registration, six core policies and a capability statement, and the fee comes off a later bid pack. The £195 credit applies only when the bid-ready pack is bought on its own, not as part of a bundle.
 
 ## More free tools
 
@@ -3518,7 +3528,7 @@ Tender timeline calculatorEnter the tender deadline and work back to your own mi
 
 ## Want help with a tender?
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work. Alerts and the suitability check are free.
+Email us at hello@tendderr.com. Tell us what you do and where you work. You can also call 0333 339 7931: leave a message and we’ll get back to you. Alerts and the suitability check are free.
 
 Find contracts for my business
 
@@ -3600,7 +3610,7 @@ Tender readiness checkerAnswer eleven quick questions about your firm and get a 
 
 ## Want help with a tender?
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work. Alerts and the suitability check are free.
+Email us at hello@tendderr.com. Tell us what you do and where you work. You can also call 0333 339 7931: leave a message and we’ll get back to you. Alerts and the suitability check are free.
 
 Find contracts for my business
 
@@ -3678,7 +3688,7 @@ Tender readiness checkerAnswer eleven quick questions about your firm and get a 
 
 ## Want help with a tender?
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work. Alerts and the suitability check are free.
+Email us at hello@tendderr.com. Tell us what you do and where you work. You can also call 0333 339 7931: leave a message and we’ll get back to you. Alerts and the suitability check are free.
 
 Find contracts for my business
 
@@ -3713,7 +3723,7 @@ Written a tender answer yourself? Send us one answer and the question it respond
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -3747,7 +3757,7 @@ Since 1 April 2026, a supplier awarded a notifiable contract (worth £30,000 or 
 
 ## How we help in England
 
-- Free alerts from Find a Tender and regional portals, matched by a person
+- Free alerts from Find a Tender and regional portals, checked before they reach you
 - Contract renewal alerts for contracts nearing expiry
 - Framework, DPS and dynamic market applications
 - Fixed-fee bid packs, from £495
@@ -3806,7 +3816,7 @@ Email us your tender
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -3840,7 +3850,7 @@ Sell2Wales also reminds suppliers about the 30-day payment term that applies in 
 
 ## How we help in Wales
 
-- Free alerts from Sell2Wales and Find a Tender, matched by a person
+- Free alerts from Sell2Wales and Find a Tender, checked before they reach you
 - Contract renewal alerts for contracts nearing expiry
 - Central Digital Platform registration, done with you, in the bid-ready pack
 - Fixed-fee bid packs, from £495
@@ -3897,7 +3907,7 @@ Email us your tender
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -3905,13 +3915,13 @@ Find contracts for my business
 
 URL: https://tendderr.com/regions/northern-ireland.html
 Title: Public Sector Tenders in Northern Ireland: eTendersNI Help | Tendderr
-Summary: Public-sector tenders in Northern Ireland: eTendersNI, Find a Tender, share codes and Irish eTenders across the border. Free alerts, fixed-fee bid help.
+Summary: Public-sector tenders in Northern Ireland: eTendersNI, Find a Tender and share codes. Free alerts, fixed-fee bid help.
 
 Public-sector tenders in
 
 # Northern Ireland
 
-Find, and bid for, Northern Ireland public contracts on eTendersNI and Find a Tender, with cross-border support on Irish eTenders.
+Find, and bid for, Northern Ireland public contracts on eTendersNI and Find a Tender.
 
 Free tender alerts. Fixed fee, no win fee, no cut of what you win.
 
@@ -3921,7 +3931,6 @@ eTendersNI is free. Register, choose the CPV categories that match your work, an
 
 Competitions on eTendersNI that need a Procurement Act 2023 notice are also published on Find a Tender. Others appear only on eTendersNI. Find a Tender is free. Source: eTendersNI notice, 2 February 2026 (https://etendersni.gov.uk/epps/viewInfo.do?entryId=6381479&sec=newItems).
 
-Northern Ireland firms can also bid for Republic of Ireland public tenders on Irish eTenders. These follow different rules, for example tax clearance. Sources: eTenders (https://www.etenders.gov.ie/); Revenue (https://www.revenue.ie/en/starting-a-business/tax-clearance/when-is-a-tax-clearance-certificate-required/to-apply-for-certain-grants-and-public-sector-contracts.aspx).
 
 ## Rules worth knowing
 
@@ -3931,7 +3940,7 @@ Share codes. To bid for above-threshold or notifiable competitions, register on 
 
 ## How we help in Northern Ireland
 
-- Free alerts from eTendersNI, Find a Tender and Irish eTenders, matched by a person
+- Free alerts from eTendersNI and Find a Tender, checked before they reach you
 - Contract renewal alerts for contracts nearing expiry
 - Central Digital Platform registration and share codes, done with you, in the bid-ready pack
 - Fixed-fee bid packs, from £495
@@ -3947,8 +3956,6 @@ Checked against official sources on 31 October 2026. General information, not le
 - eTendersNI notice on the Procurement Act 2023 and Find a Tender (eTendersNI, 2 February 2026) (https://etendersni.gov.uk/epps/viewInfo.do?entryId=6381479&sec=newItems)
 - Supplier tender support (Education Authority Northern Ireland) (https://www.eani.org.uk/procurement/supplier-tender-support)
 - Guidance: devolved contracting authorities (GOV.UK, updated 15 April 2026) (https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-plan-phase/guidance-devolved-contracting-authorities-html)
-- eTenders (Office of Government Procurement, Ireland) (https://www.etenders.gov.ie/)
-- Tax clearance for grants and public sector contracts (Revenue, Ireland, published 8 May 2026) (https://www.revenue.ie/en/starting-a-business/tax-clearance/when-is-a-tax-clearance-certificate-required/to-apply-for-certain-grants-and-public-sector-contracts.aspx)
 
 ## Tenders in Northern Ireland: common questions
 
@@ -3964,9 +3971,6 @@ Competitions on eTendersNI that need a Procurement Act 2023 notice are also publ
 
 It’s how you share your Central Digital Platform details with a buyer. For above-threshold or notifiable competitions on eTendersNI, you register on Find a Tender and give the buyer your share code. Some buyers say a tender without one may be rejected.
 
-### Can you help with Republic of Ireland tenders?
-
-Yes. Northern Ireland firms can get alerts for, and help bidding on, Irish eTenders. These follow different rules, for example tax clearance, and we’ll explain what’s involved.
 
 ## Sectors we cover in Northern Ireland
 
@@ -3995,7 +3999,7 @@ Email us your tender
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -4009,18 +4013,18 @@ Where we work
 
 # Public-sector tenders by region
 
-We cover England, Wales and Northern Ireland, with cross-border support on Irish eTenders. We don’t currently cover Scotland.
+We cover England, Wales and Northern Ireland. We don’t currently cover Scotland.
 
 Free tender alerts. Fixed fee, no win fee, no cut of what you win.
 
 ## Choose your region
 
-EnglandFind a Tender, Contracts Finder and regional portals such as YORtender.WalesSell2Wales, the Welsh Digital Platform, and the Welsh rules.Northern IrelandeTendersNI, Find a Tender and share codes, plus Irish eTenders across the border.
+EnglandFind a Tender, Contracts Finder and regional portals such as YORtender.WalesSell2Wales, the Welsh Digital Platform, and the Welsh rules.Northern IrelandeTendersNI, Find a Tender and share codes.
 Each region page cites the official guidance it’s based on. General information, not legal advice.
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -4135,7 +4139,7 @@ Source: GOV.UK: new legislative requirements under the Procurement Act 2023 (htt
 
 Get a free tender alert
 
-Calls answered by a real person: 0333 339 7931
+Phone 0333 339 7931: leave a message and we’ll get back to you
 
 ## More guides
 
@@ -4152,7 +4156,7 @@ On 24 February 2025. Procurements that started before then carry on under the ol
 
 ### Does the Procurement Act 2023 apply in Scotland?
 
-Devolved Scottish authorities continue to follow Scottish procurement law, so most Scottish public-sector buying isn’t run under the Act. Tendderr covers England, Wales and Northern Ireland, plus Irish eTenders.
+Devolved Scottish authorities continue to follow Scottish procurement law, so most Scottish public-sector buying isn’t run under the Act. Tendderr covers England, Wales and Northern Ireland.
 
 ### Do I have to pay to see public-sector tenders?
 
@@ -4172,7 +4176,7 @@ At least eight working days, starting on the day the contract award notice is pu
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -4231,7 +4235,7 @@ You need to re-register. If you use the same email address, your saved searches 
 
 ## Want a hand?
 
-Our bid-ready pack (£195) does the registration with you on a call. You sign in to your own account yourself. It also includes six core policies and a one-page capability statement.
+Our bid-ready pack (£195) does the registration with you by email. You sign in to your own account yourself. It also includes six core policies and a one-page capability statement.
 
 ## Sources
 
@@ -4247,7 +4251,7 @@ Our bid-ready pack (£195) does the registration with you on a call. You sign in
 
 Get a free tender alert
 
-Calls answered by a real person: 0333 339 7931
+Phone 0333 339 7931: leave a message and we’ll get back to you
 
 ## More guides
 
@@ -4280,7 +4284,7 @@ Only when you want to bid. From 1 April 2026, you also need an identifier to giv
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -4331,7 +4335,7 @@ The Act doesn’t apply to procurements started before 24 February 2025, or to c
 
 ## Getting on the right ones
 
-Many councils, schools and housing associations buy cleaning, grounds, maintenance and building work through frameworks and dynamic markets. Our free tender alert flags the ones that fit you when they open or reopen. Our framework and DPS applications service prepares the application with you: from £395 for a DPS or dynamic market, and from £795 for a full framework. No win fee.
+Many councils, schools and housing associations buy cleaning, grounds, maintenance and building work through frameworks and dynamic markets. Our free tender alert flags the ones that fit you when they open or reopen. Our framework and DPS applications service prepares the application with you: from £295 for a DPS or dynamic market, and from £495 for a full framework. No win fee, no VAT added.
 
 ## Sources
 
@@ -4348,7 +4352,7 @@ Many councils, schools and housing associations buy cleaning, grounds, maintenan
 
 Get a free tender alert
 
-Calls answered by a real person: 0333 339 7931
+Phone 0333 339 7931: leave a message and we’ll get back to you
 
 ## More guides
 
@@ -4381,7 +4385,7 @@ Yes, if it meets the conditions. Buyers can’t require audited accounts from su
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -4459,7 +4463,7 @@ Our social value plan does this for the contract in front of you: £145 as an ad
 
 Get a free tender alert
 
-Calls answered by a real person: 0333 339 7931
+Phone 0333 339 7931: leave a message and we’ll get back to you
 
 ## More guides
 
@@ -4488,7 +4492,7 @@ From 1 January 2027 it brings in a new Social Value Model for central government
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -4496,7 +4500,7 @@ Find contracts for my business
 
 URL: https://tendderr.com/guides/find-public-sector-tenders.html
 Title: Where to Find Public Sector Tenders (UK and NI) | Tendderr
-Summary: Free official portals for public-sector tenders: Find a Tender, Contracts Finder, Sell2Wales, eTendersNI, YORtender and Irish eTenders. Checked October 2026.
+Summary: Free official portals for public-sector tenders: Find a Tender, Contracts Finder, Sell2Wales, eTendersNI, YORtender. Checked October 2026.
 
 Guide
 
@@ -4505,7 +4509,7 @@ Guide
 Last checked against official sources: 30 October 2026. General information, not legal advice.
 
 Short answer
-Start with Find a Tender, the government’s free central digital platform. Below-threshold notices must now be published there too. Then add the portals your buyers use: Sell2Wales for Wales, eTendersNI for Northern Ireland, regional portals such as YORtender for many Yorkshire councils, and eTenders for the Republic of Ireland. You shouldn’t have to pay to view public-sector opportunities.
+Start with Find a Tender, the government’s free central digital platform. Below-threshold notices must now be published there too. Then add the portals your buyers use: Sell2Wales for Wales, eTendersNI for Northern Ireland, regional portals such as YORtender for many Yorkshire councils. You shouldn’t have to pay to view public-sector opportunities.
 
 ## The main portals
 
@@ -4522,8 +4526,7 @@ Official public-sector tender portals we monitor
 | eTendersNI (https://www.finance-ni.gov.uk/articles/register-email-alerts-ni-public-sector-tender-opportunities) | Northern Ireland | Free to register. Choose your CPV categories and the account Administrator gets alerts. | 
 
 | YORtender (https://yortender.eu-supply.com/ctm/Company/CompanyRegistration/RegisterCompany?B=UK) | Yorkshire and the Humber | Shared e-tendering portal used by councils such as Wakefield and the West Yorkshire Combined Authority. | 
-
-| eTenders (https://www.etenders.gov.ie/) | Republic of Ireland | The Irish Government’s tenders portal. | 
+ 
 
 Sources: Cabinet Office short guide for suppliers (https://www.gov.uk/government/publications/procurement-act-2023-short-guides/the-procurement-act-2023-a-short-guide-for-suppliers-html); GOV.UK below-threshold guidance (https://www.gov.uk/government/publications/procurement-act-2023-guidance-documents-define-phase/guidance-below-threshold-contracts-html); Department of Finance NI (https://www.finance-ni.gov.uk/articles/register-email-alerts-ni-public-sector-tender-opportunities); Wakefield Council (https://www.wakefield.gov.uk/business/procurement-and-tendering/selling-to-the-council); West Yorkshire Combined Authority (https://www.westyorks-ca.gov.uk/governance/procurement/).
 
@@ -4535,13 +4538,10 @@ Many Yorkshire and Humber public bodies advertise through YORtender, including W
 
 eTendersNI is free. Register, choose the CPV categories that match your work, and the Administrator on your account receives email alerts. The Department of Finance lists a helpdesk on 0800 240 4545. Source: Department of Finance NI (https://www.finance-ni.gov.uk/articles/register-email-alerts-ni-public-sector-tender-opportunities).
 
-## Republic of Ireland (Irish eTenders)
-
-Irish public-sector opportunities are advertised on eTenders. If payments to you from a public-sector contract will exceed €10,000 (including VAT) in a year, you need an Irish Tax Clearance Certificate. Construction contracts also need a Relevant Contracts Tax rate of 0% or 20%. Source: Revenue (Ireland) (https://www.revenue.ie/en/starting-a-business/tax-clearance/when-is-a-tax-clearance-certificate-required/to-apply-for-certain-grants-and-public-sector-contracts.aspx).
 
 ## Let us do the searching
 
-Our free tender alert covers all of these. A person checks each match against your trade and area, and our contract renewal alerts flag contracts nearing expiry. Not ready to bid direct? The subcontracting route pack (£195) finds the main contractors winning work near you.
+Our free tender alert covers all of these. Each match is checked against your trade and area before it reaches you, and our contract renewal alerts flag contracts nearing expiry. Not ready to bid direct? The subcontracting route pack (£195) finds the main contractors winning work near you.
 
 ## Sources
 
@@ -4554,8 +4554,6 @@ Our free tender alert covers all of these. A person checks each match against yo
 - YORtender supplier registration (https://yortender.eu-supply.com/ctm/Company/CompanyRegistration/RegisterCompany?B=UK)
 - Selling to the council (Wakefield Council) (https://www.wakefield.gov.uk/business/procurement-and-tendering/selling-to-the-council)
 - Procurement (West Yorkshire Combined Authority) (https://www.westyorks-ca.gov.uk/governance/procurement/)
-- eTenders (Office of Government Procurement, Ireland) (https://www.etenders.gov.ie/)
-- Tax clearance for grants and public sector contracts (Revenue, Ireland, published 8 May 2026) (https://www.revenue.ie/en/starting-a-business/tax-clearance/when-is-a-tax-clearance-certificate-required/to-apply-for-certain-grants-and-public-sector-contracts.aspx)
 
 ## How Tendderr can help
 
@@ -4565,7 +4563,7 @@ Our free tender alert covers all of these. A person checks each match against yo
 
 Get a free tender alert
 
-Calls answered by a real person: 0333 339 7931
+Phone 0333 339 7931: leave a message and we’ll get back to you
 
 ## More guides
 
@@ -4588,13 +4586,10 @@ Find a Tender is free, and the government says you shouldn’t pay to view publi
 
 Many use YORtender, the shared Yorkshire and Humber e-tendering portal, as well as Find a Tender.
 
-### Do I need tax clearance to bid for Irish public contracts?
-
-You need an Irish Tax Clearance Certificate if payments from a public-sector contract will exceed €10,000 including VAT in a year, according to Revenue.
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -4627,11 +4622,11 @@ How long frameworks last, when they reopen, how dynamic markets stay open, and w
 The 10% minimum weighting under PPN 002, the PPN 026 model from 2027, and commitments you can keep.
 
 ### Where to find public-sector tenders
-The free official portals: Find a Tender, Sell2Wales, eTendersNI, YORtender and Irish eTenders.
+The free official portals: Find a Tender, Sell2Wales, eTendersNI and YORtender.
 
 ## Start with a free tender alert
 
-Email us at hello@tendderr.com or call 0333 339 7931. Tell us what you do and where you work, and we’ll take it from there.
+Email us at hello@tendderr.com. Tell us what you do and where you work, and we’ll take it from there. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 Find contracts for my business
 
@@ -4655,7 +4650,7 @@ This notice explains what personal information Tendderr holds, why, and what you
 
 Tendderr is a trading name of Mark Hutchinson, a sole trader, of Ground Floor, Radley House, Richardshaw Road, Leeds, LS28 6LE, United Kingdom. We are the controller of the personal information described in this notice.
 
-For any privacy question or request, email us at hello@tendderr.com, call 0333 339 7931 or write to us at the address above.
+For any privacy question or request, email us at hello@tendderr.com or write to us at the address above. You can also call 0333 339 7931: leave a message and we’ll get back to you.
 
 ## What information we hold
 

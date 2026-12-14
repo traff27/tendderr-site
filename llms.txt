@@ -1,41 +1,41 @@
 # Tendderr
 
-> Tendderr helps small and mid-sized contractors find suitable public-sector contracts and prepare tenders, in England, Wales and Northern Ireland, plus Irish eTenders support. We don't cover Scotland. Sectors: commercial cleaning, grounds maintenance, property maintenance, minor construction and refurbishment, trades and repairs (electrical, plumbing, heating, roofing), pest control, security and CCTV, waste and recycling, fire safety, gas and electrical compliance, IT support and telecoms, and facilities management. Fixed fees, published up front, no win fee: clients keep 100% of what they win.
+> Tendderr helps small and mid-sized contractors find suitable public-sector contracts and prepare tenders, in England, Wales and Northern Ireland. We don't cover Scotland. Sectors: commercial cleaning, grounds maintenance, property maintenance, minor construction and refurbishment, trades and repairs (electrical, plumbing, heating, roofing), pest control, security and CCTV, waste and recycling, fire safety, gas and electrical compliance, IT support and telecoms, and facilities management. Fixed fees, published up front, no win fee: clients keep 100% of what they win.
 
 Key facts:
 - Business: Tendderr is a trading name of a sole trader based in Leeds, West Yorkshire, UK. Not VAT registered.
-- Contact: phone 0333 339 7931 (+44 333 339 7931), answered by a real person; email hello@tendderr.com; website https://tendderr.com/
+- Contact: email hello@tendderr.com (main contact); phone 0333 339 7931 (+44 333 339 7931): leave a message and we’ll get back to you; website https://tendderr.com/
 - Prices (GBP, fixed fees):
   - Tender alerts and suitability check: free
   - Review of one bid answer: free (email hello@tendderr.com)
-  - Bid packs (bid preparation): Essential from £495 (single lot, standard ITT, up to about five quality questions); Standard from £750 (larger quality section, or PSQ plus ITT); Complete from £995 (multi-lot or complex bids, social value plan included)
-  - DPS or dynamic market application: from £395
-  - Full framework application: from £795
-  - Bid-ready pack (Central Digital Platform registration done with you, six core policies, one-page capability statement): £195, credited in full against a paid bid pack ordered within 3 months
-  - 'Tender Ready' starter bundle: £295 (bid-ready pack, social value plan add-on and a free tender alert setup call; saves £45)
+  - Bid packs (bid preparation): Essential £495 (single lot, standard ITT, up to about five quality questions); Standard from £750 (larger quality section, or PSQ plus ITT); Complete from £995 (multi-lot or complex bids, social value plan included)
+  - DPS or dynamic market application: from £295
+  - Full framework application: from £495
+  - Bid-ready pack (Central Digital Platform registration done with you, six core policies, one-page capability statement): £195, credited in full against a paid bid pack ordered within 3 months. The £195 credit applies only when the bid-ready pack is bought on its own, not as part of a bundle
+  - 'Tender Ready' starter bundle: £295 (bid-ready pack, social value plan add-on and free tender alert setup by email; saves £45)
   - Re-bid bundle: from £575 (lost-bid review plus an Essential bid pack for the re-tender; saves £45)
   - Lost-bid review and re-bid plan: £125 (free for Tendderr's own bid clients)
   - Social value plan: £145 as an add-on, £245 standalone
   - Subcontracting route pack: £195
   - Accreditation help: CHAS or another SSIP scheme from £295 (1–4 staff), £395 (5–14 staff) or £495 (15 or more staff), one scheme per job; Cyber Essentials preparation from £195; waste carrier registration help from £95. Scheme, certification and licence fees paid by you to the scheme. No VAT added.
-  - Free bid pack offer: free for the first 20 firms until 31 January 2027; one pack per firm, covering one lot; whole contract value up to about £500,000 excluding VAT, including any extension options; not works or construction contracts; no obligation; 20 of 20 places left (updated by hand)
-- No win fee: clients keep 100% of what they win. Any partner referral fee, including how much it is, is disclosed first, and client details are only passed on with explicit consent. Prices are "from" prices for a fixed fee agreed before work starts. No VAT added.
+  - Free bid pack offer: 15 free places for firms that get in touch by 31 December 2026; one pack per firm, covering one lot; whole contract value up to about £500,000 excluding VAT, including any extension options; not works or construction contracts; no obligation; 15 of 15 places left (updated by hand; the count only goes down when a place is claimed). A place counts as claimed once we've confirmed eligibility and scope with the firm and they've committed to submit. It does not count at first contact.
+- No win fee: clients keep 100% of what they win. Any partner referral fee, including how much it is, is disclosed first, and client details are only passed on with explicit consent. Prices are fixed or "from" prices, as marked, for a fixed fee agreed before work starts. No VAT added.
 - Quotes: send the tender documents to hello@tendderr.com (subject "Tender for a quote"). We'll send a fixed quote within 2 working days of receiving your tender documents.
 - Contract renewal alerts: included free in the tender alert; flags suitable contracts nearing expiry before they're re-tendered.
 - Free tools (run in the browser, nothing stored): tender readiness checker, tender timeline calculator, social value and PPN checklist.
 - Guides cite GOV.UK and official portals and were last checked 30 October 2026. They're general information, not legal advice.
 
 ## Services
-- [Free Public Sector Tender Alerts for Contractors](https://tendderr.com/services/tender-alerts.html): Free public-sector tender alerts matched by a person to your trade and area, with contract renewal alerts and a free suitability check. England, Wales and NI.
-- [Framework and DPS Application Help, from £395](https://tendderr.com/services/framework-dps-applications.html): Help getting onto public-sector frameworks, DPSs and dynamic markets: from £395 for a DPS or dynamic market, from £795 for a full framework. No win fee.
-- [Bid-Ready Pack: CDP Registration and Tender Policies, £195](https://tendderr.com/services/bid-ready-pack.html): Bid-ready pack, £195: Central Digital Platform registration done with you on a call, six core policies and a one-page capability statement.
-- [Bid Writing for Public Sector Tenders, Fixed Fee](https://tendderr.com/services/bid-preparation.html): Fixed-fee bid writing for public-sector tenders: Essential from £495, Standard from £750, Complete from £995. Fixed quote within 2 working days. No win fee.
+- [Free Public Sector Tender Alerts for Contractors](https://tendderr.com/services/tender-alerts.html): Free public-sector tender alerts matched to your trade and area, checked before they reach you, with contract renewal alerts and a free suitability check. England, Wales and NI.
+- [Framework and DPS Application Help, from £295](https://tendderr.com/services/framework-dps-applications.html): Help getting onto public-sector frameworks, DPSs and dynamic markets: from £295 for a DPS or dynamic market, from £495 for a full framework. No win fee, no VAT added.
+- [Bid-Ready Pack: CDP Registration and Tender Policies, £195](https://tendderr.com/services/bid-ready-pack.html): Bid-ready pack, £195: Central Digital Platform registration done with you by email, six core policies and a one-page capability statement.
+- [Bid Writing for Public Sector Tenders, Fixed Fee](https://tendderr.com/services/bid-preparation.html): Fixed-fee bid writing for public-sector tenders: Essential £495, Standard from £750, Complete from £995. Fixed quote within 2 working days. No win fee, no VAT added.
 - [Lost Tender Review and Re-Bid Plan, £125](https://tendderr.com/services/lost-bid-review.html): Lost a tender? A plain-English review of your assessment summary and a re-bid plan for next time. £125, free for our own bid clients.
 - [Social Value Plan for Tenders, from £145](https://tendderr.com/services/social-value-plan.html): Social value commitments written for your tender, with numbers, owners and reporting dates you can deliver. £145 as an add-on, £245 standalone.
 - [Subcontracting Route Pack: Supply Chain Registration, £195](https://tendderr.com/services/subcontracting-route-pack.html): Too small to bid direct? Find the main contractors winning public work near you and get onto their supply chains. Subcontracting route pack, £195.
 - [Accreditation Help: CHAS, SSIP, Cyber Essentials and Waste Carrier Registration](https://tendderr.com/services/accreditation-help.html): Help preparing CHAS or another SSIP scheme, Cyber Essentials and waste carrier registration applications: from £95. We prepare and check your application with you. No VAT added.
-- [Free Bid Pack for the First 20 Firms, until 31 Jan 2027](https://tendderr.com/services/free-bid-pack.html): A free bid pack for the first 20 firms, until 31 January 2027: one pack per firm, covering one lot. Whole contract value up to about £500,000 excluding VAT, including extensions. Not works or construction contracts. No obligation.
-- [Tender Writing and Bid Support Prices](https://tendderr.com/services/): No win fee: keep 100% of what you win. Free tender alerts, bid packs from £495, DPS from £395, frameworks from £795, bundles from £295. No VAT added.
+- [Free Bid Pack: 15 Free Places, Get in Touch by 31 Dec 2026](https://tendderr.com/services/free-bid-pack.html): 15 free places for firms that get in touch by 31 December 2026: one free bid pack per firm, covering one lot. Whole contract value up to about £500,000 excluding VAT, including extensions. Not works or construction contracts. No obligation.
+- [Tender Writing and Bid Support Prices](https://tendderr.com/services/): No win fee: keep 100% of what you win. Free tender alerts, bid packs from £495, DPS from £295, frameworks from £495, bundles from £295. No VAT added.
 
 ## Sectors
 - [Cleaning Tenders and Public Sector Cleaning Contracts](https://tendderr.com/sectors/commercial-cleaning.html): Cleaning tenders from councils, schools, NHS trusts and housing associations in England, Wales and NI. Free tender alerts, fixed-fee bid help, no win fee.
@@ -56,7 +56,7 @@ Key facts:
 - [How to Register on the Central Digital Platform](https://tendderr.com/guides/central-digital-platform-registration.html): Register free on the Central Digital Platform (Find a Tender) in three steps, get your unique identifier (PPON) and know what to have ready. GOV.UK sourced.
 - [Frameworks, DPS and Dynamic Markets Explained](https://tendderr.com/guides/frameworks-dps-dynamic-markets.html): How frameworks, open frameworks, DPSs and dynamic markets work under the Procurement Act 2023: terms, reopening and fees. Sourced from GOV.UK.
 - [Social Value in Public Sector Tenders: PPN 002 and PPN 026](https://tendderr.com/guides/social-value-in-tenders.html): Social value in public tenders: the 10% minimum weighting under PPN 002, the PPN 026 model from 1 January 2027, and commitments you can deliver.
-- [Where to Find Public Sector Tenders (UK and NI)](https://tendderr.com/guides/find-public-sector-tenders.html): Free official portals for public-sector tenders: Find a Tender, Contracts Finder, Sell2Wales, eTendersNI, YORtender and Irish eTenders. Checked October 2026.
+- [Where to Find Public Sector Tenders (UK and NI)](https://tendderr.com/guides/find-public-sector-tenders.html): Free official portals for public-sector tenders: Find a Tender, Contracts Finder, Sell2Wales, eTendersNI, YORtender. Checked October 2026.
 - [Public Sector Tendering Guides for Small Contractors](https://tendderr.com/guides/): Free guides for small contractors: Procurement Act 2023, CDP registration, frameworks and dynamic markets, social value, and where to find tenders.
 
 ## Free tools
@@ -68,7 +68,7 @@ Key facts:
 ## Regions
 - [Public Sector Tenders in England for Small Contractors](https://tendderr.com/regions/england.html): Public-sector tenders in England: Find a Tender, Contracts Finder and regional portals such as YORtender, plus Central Digital Platform registration. Free alerts.
 - [Public Sector Tenders in Wales: Sell2Wales Help](https://tendderr.com/regions/wales.html): Public-sector tenders in Wales: Sell2Wales, the Welsh Digital Platform, Central Digital Platform registration and the Welsh rules. Free alerts, fixed-fee bid help.
-- [Public Sector Tenders in Northern Ireland: eTendersNI Help](https://tendderr.com/regions/northern-ireland.html): Public-sector tenders in Northern Ireland: eTendersNI, Find a Tender, share codes and Irish eTenders across the border. Free alerts, fixed-fee bid help.
+- [Public Sector Tenders in Northern Ireland: eTendersNI Help](https://tendderr.com/regions/northern-ireland.html): Public-sector tenders in Northern Ireland: eTendersNI, Find a Tender and share codes. Free alerts, fixed-fee bid help.
 - [Public Sector Tenders by Region: England, Wales, NI](https://tendderr.com/regions/): Public-sector tenders in England, Wales and Northern Ireland: where they are published, what to register for, and how Tendderr helps. Sourced from official guidance.
 
 ## Optional
