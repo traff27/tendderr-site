@@ -509,7 +509,7 @@ How local government procurement spend in England was split, 2024
 
 - 12% with SMEs based elsewhere (£9.7bn)
 
-- 65% with all other suppliers
+- 65% with all other suppliers (our calculation from the same figures)
 
 Source: British Chambers of Commerce & Tussell, SME Procurement Tracker 2025 (PDF) (https://www.britishchambers.org.uk/wp-content/uploads/2025/05/BCC-Tussell-AutogenAI-SME-PROCUREMENT-TRACKER-2025.pdf) (2024 figures)
 
